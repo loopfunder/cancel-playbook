@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "STRAVA",
+    "STRAVA.COM"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.strava.com/account",
+  "category": "Fitness/Gyms",
+  "click_path": [
+    "Sign in at strava.com in a web browser and open Settings -> My Account.",
+    "Under Membership, click Cancel Subscription (or manage via Apple/Google Play if billed in-app).",
+    "Confirm cancellation to revert to a free Strava account at period end."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "GPX",
+    "TCX",
+    "FIT",
+    "CSV",
+    "ZIP"
+  ],
+  "data_export_notes": "Strava offers a first-class Bulk Export archive (Settings -> My Account -> Download or Delete Your Account -> Get Started) delivering all original FIT/GPX activity files and CSVs.",
+  "data_export_url": "https://support.strava.com/en-us/articles/15401919-how-do-i-export-my-strava-data",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Confirm cancellation of my Strava recurring subscription at the end of the current term while keeping my free activity archive intact.",
+  "service_id": "s024",
+  "service_name": "Strava",
+  "service_slug": "strava",
+  "source_sha256": "e67eb140d509abd19356ad9d2dc81b7d1d296c641e0cff971fd12cab0f1152e1",
+  "source_url": "https://support.strava.com/en-us/articles/15401936-how-do-i-cancel-my-subscription",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "PELOTON",
+    "ONEPELOTON",
+    "PELOTON INTERACTIVE"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.onepeloton.com/membership",
+  "category": "Fitness/Gyms",
+  "click_path": [
+    "Sign in at members.onepeloton.com (or account.onepeloton.com) in a browser.",
+    "Click your profile menu -> Preferences -> Subscriptions / Memberships.",
+    "Select Cancel Membership next to All-Access or App Membership and confirm."
+  ],
+  "dark_patterns": [
+    "Prompts with Pause Membership or lower-tier App plan alternatives."
+  ],
+  "data_export_formats": [
+    "CSV (Workout History)",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Members can download workout CSV history from their Peloton web profile (Workouts -> Download Workouts) before cancellation and request full records via privacy@onepeloton.com.",
+  "data_export_url": "https://www.onepeloton.com/privacy-policy",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline any pause or downgrade offer. Cancel my Peloton membership immediately and confirm termination of auto-renewal in writing under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s020",
+  "service_name": "Peloton",
+  "service_slug": "peloton",
+  "source_sha256": "5ad63e1e732febe9188383907413cd356ffbbea3fbbded99b113b8dfe228a5fc",
+  "source_url": "https://support.onepeloton.com/s/article/Peloton-Membership-How-to-Manage-Your-All-Access-Membership",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

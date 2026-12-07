@@ -1,0 +1,32 @@
+{
+  "item_id": "s051",
+  "title": "Nintendo Switch Online",
+  "points": 6,
+  "agree": 2,
+  "slot_path": "data/s051/data.json",
+  "detail": {
+    "summary": "Verify cancellation URL, billing descriptors, click path, dark-pattern notes, and data-export documentation for Nintendo Switch Online (Gaming, blind agreement = 2, CC0-1.0).",
+    "effort": "standard",
+    "tier": "standard",
+    "measures": [
+      "canonical data.json",
+      "blind agreement = 2",
+      "CC0-1.0 only",
+      "attested_original: true"
+    ]
+  },
+  "spec": {
+    "tier": "standard",
+    "agree": 2,
+    "canonical_file": "data.json",
+    "allowed_licences": [
+      "CC0-1.0"
+    ],
+    "require_attested_original": true,
+    "limits": {
+      "max_bytes": 65536,
+      "sorted_keys": true,
+      "no_timestamps": true
+    }
+  }
+}

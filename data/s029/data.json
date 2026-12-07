@@ -1,0 +1,38 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "SUBSTACK",
+    "SUBSTACK.COM"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://substack.com/settings",
+  "category": "News/Media",
+  "click_path": [
+    "Sign in at substack.com/settings.",
+    "Scroll to Subscriptions and click the publication you wish to cancel.",
+    "Scroll to Account actions and click Cancel your paid subscription."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "CSV (Creator Subscriber List)",
+    "HTML (Posts)",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Creators can export full subscriber CSVs and post HTML archives directly in Publication Settings -> Exports; readers can manage privacy requests via substack.com/privacy.",
+  "data_export_url": "https://substack.com/privacy",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Cancel my paid Substack publication subscription immediately so it does not auto-renew at the end of the billing period.",
+  "service_id": "s029",
+  "service_name": "Substack",
+  "service_slug": "substack",
+  "source_sha256": "1cde702e76b1ee549366a3382344ef984df9893509c74b83ff716d87940cd145",
+  "source_url": "https://substack.com/privacy",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "PANDORA",
+    "PANDORA*"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.pandora.com/settings/subscription",
+  "category": "Music/Audio",
+  "click_path": [
+    "Sign in at pandora.com/settings/subscription in a web browser.",
+    "Select Switch Plans under your active tier.",
+    "Click Cancel Subscription at the bottom of the plan comparison.",
+    "Enter password if prompted and confirm downgrade to ad-supported free tier."
+  ],
+  "dark_patterns": [
+    "Cancel link is placed beneath Switch Plans rather than directly on the primary billing header."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Pandora personal data access and deletion requests are processed via the SiriusXM/Pandora Privacy Portal linked at pandora.com/privacy.",
+  "data_export_url": "https://www.pandora.com/privacy",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Please cancel my Pandora subscription and revert the account to the free tier without further recurring billing under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s012",
+  "service_name": "Pandora",
+  "service_slug": "pandora",
+  "source_sha256": "adf68e8855d170d4acbe750962a1cabababbfc4a23c61bece12ae0f089326cf6",
+  "source_url": "https://help.pandora.com/s/article/Cancel-your-Subscription-1519949295562",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "ROBINHOOD GOLD",
+    "ROBINHOOD",
+    "RH*GOLD"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://robinhood.com/account",
+  "category": "Personal Finance",
+  "click_path": [
+    "Open Robinhood web or mobile app -> Account -> Menu -> Robinhood Gold.",
+    "Pay off or adjust any active margin balance exceeding non-Gold limits.",
+    "Tap Cancel membership (note: Robinhood Gold Card holders must close card separately if required)."
+  ],
+  "dark_patterns": [
+    "Active margin borrowing or Gold Card linkage can block cancellation until margin is settled."
+  ],
+  "data_export_formats": [
+    "PDF (Statements & 1099s)",
+    "CSV (via Support)"
+  ],
+  "data_export_notes": "Download monthly statements, trade confirmations, and 1099 tax PDFs under Account -> Reports and Statements.",
+  "data_export_url": "https://robinhood.com/us/en/support/articles/finding-your-reports-and-statements/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Downgrade my Robinhood Gold membership immediately and stop future monthly or annual membership billing.",
+  "service_id": "s058",
+  "service_name": "Robinhood Gold",
+  "service_slug": "robinhood-gold",
+  "source_sha256": "e3674df93c1b8622c37c7d70d1db3d0c47d08f1ac8909726aaef389e1b57f988",
+  "source_url": "https://robinhood.com/us/en/support/articles/downgrading-from-gold/",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "SEC/FINRA Statement Retention & CCPA Access Rights"
+  ],
+  "verified_date": "2026-12-07"
+}

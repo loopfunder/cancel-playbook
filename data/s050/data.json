@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "MICROSOFT*XBOX",
+    "XBOX GAME PASS",
+    "MSFT *XBOX"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://account.microsoft.com/services",
+  "category": "Gaming",
+  "click_path": [
+    "Sign in at account.microsoft.com/services.",
+    "Locate Xbox Game Pass and select Manage.",
+    "Click Cancel subscription (or Turn off recurring billing) and confirm."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "JSON",
+    "CSV",
+    "ZIP"
+  ],
+  "data_export_notes": "Cloud saves remain tied to your Xbox profile; download full account and purchase history at account.microsoft.com/privacy.",
+  "data_export_url": "https://account.microsoft.com/privacy",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Cancel recurring billing for my Xbox Game Pass subscription at the end of the current period with written confirmation.",
+  "service_id": "s050",
+  "service_name": "Xbox Game Pass",
+  "service_slug": "xbox-game-pass",
+  "source_sha256": "bc72c474860c6eeb0dac38c0ab5c4b8e9f4f7a2bf0aeb6370416bf3d983e5547",
+  "source_url": "https://support.xbox.com/en-US/help/subscriptions-billing/manage-subscriptions/cancel-recurring-billing-or-subscription",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

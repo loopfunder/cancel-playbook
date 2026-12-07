@@ -1,0 +1,43 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "MICROSOFT*365",
+    "MICROSOFT *OFFICE",
+    "MSFT *"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://account.microsoft.com/services",
+  "category": "SaaS/AI/Productivity",
+  "click_path": [
+    "Log in at account.microsoft.com/services with the Microsoft account billed for 365.",
+    "Click Manage next to Microsoft 365.",
+    "Click Cancel subscription (or Turn off recurring billing).",
+    "Scroll past benefit reminders and click I do not want my subscription."
+  ],
+  "dark_patterns": [
+    "Presents a benefit-loss summary and alternative billing interval prompts before final confirm."
+  ],
+  "data_export_formats": [
+    "OneDrive Files",
+    "PST",
+    "CSV",
+    "JSON"
+  ],
+  "data_export_notes": "Download OneDrive folders and Outlook mailbox backups before your storage reverts from 1 TB to 5 GB, which can freeze Outlook email if over quota.",
+  "data_export_url": "https://account.microsoft.com/privacy",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Turn off recurring billing and cancel my Microsoft 365 subscription effective at period end without any renewal charge under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s014",
+  "service_name": "Microsoft 365",
+  "service_slug": "microsoft-365",
+  "source_sha256": "e97d7776fa24fb8ad25680a9d045495c553288c2f4cd9b5c22024f42d8398a29",
+  "source_url": "https://support.microsoft.com/en-us/office/cancel-a-microsoft-365-subscription-46e2634c-c64b-4c65-94b9-2cc9c960e91b",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

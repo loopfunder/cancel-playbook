@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "ATT*",
+    "AT&T",
+    "AT&T MOBILITY"
+  ],
+  "cancel_method": "phone",
+  "cancel_url": "https://www.att.com/support/how-to/cancel/",
+  "category": "Telecom/Wireless",
+  "click_path": [
+    "IMPORTANT: To keep your phone number, port it to your new carrier FIRST (porting out automatically cancels the wireless line).",
+    "If you do NOT want to keep the number, call AT&T Wireless at 1-800-331-0500 (or dial 611).",
+    "Request line cancellation, ask about any remaining device installment payoffs, and record your confirmation number."
+  ],
+  "dark_patterns": [
+    "Requires calling customer care to disconnect a line if you are not porting out a phone number.",
+    "Device installment plans accelerate to full balance due upon line cancellation."
+  ],
+  "data_export_formats": [
+    "PDF (Bills)",
+    "CSV (Usage Logs)",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Download past 16 months of billing PDFs and call/text CSVs in myAT&T BEFORE disconnecting, as online billing access terminates after closure; submit formal data requests via AT&T Privacy Policy.",
+  "data_export_url": "https://www.att.com/legal/terms.privacyPolicy.html",
+  "difficulty": "phone_or_chat",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am canceling my AT&T Wireless line(s) effective today (or upon port-out completion). I decline all retention credits and loyalty plan changes. Confirm termination and final prorated/installment invoice in writing.",
+  "service_id": "s031",
+  "service_name": "AT&T Wireless",
+  "service_slug": "att-wireless",
+  "source_sha256": "abc1f65e19d6d90172e0b02aeef211e120cf54759c1362266f0e9f54d50abaa3",
+  "source_url": "https://www.att.com/support/how-to/cancel/",
+  "state_law_hooks": [
+    "FCC Number Portability Rules (47 CFR § 52.31)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "SPECTRUM",
+    "CHARTER COMM",
+    "CHARTER SPECTRUM"
+  ],
+  "cancel_method": "phone",
+  "cancel_url": "https://www.spectrum.net/support/manage-account/how-change-or-cancel-your-spectrum-service",
+  "category": "Telecom/Wireless",
+  "click_path": [
+    "Call Spectrum Retention directly at 1-833-267-6094 (or visit a Spectrum Store with equipment).",
+    "State clearly that you are moving out of footprint or switching providers and decline retention promos.",
+    "Return Spectrum modems/routers via Spectrum Store or UPS and keep the tracking receipt."
+  ],
+  "dark_patterns": [
+    "Does not offer online self-serve internet/TV cancellation; forces a phone retention call or store visit.",
+    "Spectrum does not prorate partial final months in most jurisdictions — time cancellation near the end of your billing cycle."
+  ],
+  "data_export_formats": [
+    "PDF (Statements)",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Save PDF statements from spectrum.net before closure; access/deletion rights are available under the Spectrum Privacy Policy.",
+  "data_export_url": "https://www.spectrum.net/support/general/spectrum-privacy-policy",
+  "difficulty": "phone_or_chat",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am canceling my Spectrum service effective at the end of my current billing cycle. I decline all promotional bundles and mobile trial offers. Please issue a disconnect confirmation number and equipment return receipt instructions.",
+  "service_id": "s035",
+  "service_name": "Spectrum",
+  "service_slug": "spectrum",
+  "source_sha256": "0ab345f6e1d46804360063095dfb5a28ba99791041c88c6732b5e03fd6f67b2f",
+  "source_url": "https://www.spectrum.net/support/manage-account/how-change-or-cancel-your-spectrum-service",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "GOOGLE *ONE",
+    "GOOGLE ONE",
+    "GOOGLE STORAGE"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://one.google.com/settings",
+  "category": "Cloud Storage",
+  "click_path": [
+    "Open one.google.com/settings in a web browser.",
+    "Click Cancel membership.",
+    "Confirm cancellation (note: if your usage exceeds 15 GB, Gmail sending/receiving will pause after grace period)."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "ZIP",
+    "TGZ",
+    "MBOX (Mail)",
+    "Original Photos/Drive"
+  ],
+  "data_export_notes": "Export all Drive, Photos, and Gmail data via Google Takeout before reverting to 15 GB free quota so email delivery is not interrupted.",
+  "data_export_url": "https://takeout.google.com/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Confirm cancellation of my Google One storage membership at the end of this billing period.",
+  "service_id": "s038",
+  "service_name": "Google One",
+  "service_slug": "google-one",
+  "source_sha256": "a479ef0ef15042cb2f429b006531a698c244a0fbc70e6d92c41eb863b3b04d63",
+  "source_url": "https://support.google.com/googleone/answer/9056360",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "PARAMOUNT+",
+    "PARAMOUNTPLUS",
+    "CBS ALL ACCESS"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.paramountplus.com/account/",
+  "category": "Streaming/Video",
+  "click_path": [
+    "Sign in at paramountplus.com/account in a browser.",
+    "Scroll to Subscription & Billing and click Cancel Subscription.",
+    "Decline free-month or discounted retention popups.",
+    "Select Yes, Cancel and wait for the on-screen confirmation."
+  ],
+  "dark_patterns": [
+    "Free-month and 50%-off retention popups appear repeatedly before final cancel button.",
+    "Mandatory exit reason dropdown before confirming cancellation."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Submit a Right to Access or Delete request through Paramount Your Privacy Choices portal.",
+  "data_export_url": "https://www.paramountprivacy.com/en/your-privacy-choices",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I do not want a promotional extension or discounted month. Cancel my Paramount+ auto-renewal immediately and confirm in writing under CA Bus. & Prof. Code § 17602 and NY Gen. Bus. Law § 527-a.",
+  "service_id": "s005",
+  "service_name": "Paramount+",
+  "service_slug": "paramount-plus",
+  "source_sha256": "a1fd9247c9a4ff09d0efb2d6025c2c70fb9cd2c8f4760908d17ffce4abd82652",
+  "source_url": "https://support.paramountplus.com/s/article/PI-How-do-I-cancel-my-subscription?language=en_US",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "THE ATLANTIC",
+    "THEATLANTIC.COM",
+    "ATLANTIC MEDIA"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://accounts.theatlantic.com/",
+  "category": "News/Media",
+  "click_path": [
+    "Sign in at accounts.theatlantic.com.",
+    "Open Subscription -> Manage Subscription.",
+    "Click Cancel and complete the final confirmation screen."
+  ],
+  "dark_patterns": [
+    "Surveys and discounted retention renewal screens appear before final confirmation."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Manage privacy choices and access requests through The Atlantic Privacy portal linked from account settings.",
+  "data_export_url": "https://accounts.theatlantic.com/",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Declining all retention offers. Please cancel my Atlantic subscription auto-renewal immediately and email confirmation under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s030",
+  "service_name": "The Atlantic",
+  "service_slug": "the-atlantic",
+  "source_sha256": "e4f24f013fdda7049273ae1c1e9bb990ccb6fc2db90cdd3cf3619af4f813ced2",
+  "source_url": "https://accounts.theatlantic.com/",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

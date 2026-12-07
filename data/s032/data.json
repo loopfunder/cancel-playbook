@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "VZWRLSS*",
+    "VERIZON",
+    "VERIZON WIRELESS"
+  ],
+  "cancel_method": "phone",
+  "cancel_url": "https://www.verizon.com/support/knowledge-base-206584/",
+  "category": "Telecom/Wireless",
+  "click_path": [
+    "To keep your number, generate a Number Transfer PIN in My Verizon and port out to your new carrier.",
+    "To disconnect a line without porting, sign in to My Verizon chat and type Cancel, or call 1-800-922-0204.",
+    "Verify final device payment balance and request written disconnect confirmation."
+  ],
+  "dark_patterns": [
+    "Disconnects without port-out route through support chat or retention phone queue.",
+    "Number Transfer PIN step can confuse users trying to leave quickly."
+  ],
+  "data_export_formats": [
+    "PDF (Statements)",
+    "CSV (Usage)",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Export billing PDFs and call/SMS logs from My Verizon prior to disconnect; formal data access archives are requested via Verizon Privacy Dashboard.",
+  "data_export_url": "https://www.verizon.com/privacy/your-data",
+  "difficulty": "phone_or_chat",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am disconnecting my Verizon service line(s) and decline all retention credits or plan changes. Please process the disconnect effective immediately and confirm via email.",
+  "service_id": "s032",
+  "service_name": "Verizon",
+  "service_slug": "verizon",
+  "source_sha256": "af8ae422b6606ef28f40c4923fef2330630e031f80b5c8ff1831528aebf16a52",
+  "source_url": "https://www.verizon.com/support/knowledge-base-206584/",
+  "state_law_hooks": [
+    "FCC Number Portability Rules (47 CFR § 52.31)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

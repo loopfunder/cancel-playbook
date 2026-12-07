@@ -1,0 +1,42 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "HULU",
+    "HULU.COM",
+    "HULUPLUS"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://secure.hulu.com/account",
+  "category": "Streaming/Video",
+  "click_path": [
+    "Sign in at secure.hulu.com/account on a web browser.",
+    "Scroll to Your Subscription and select Cancel.",
+    "Decline pause or discounted bundle retention prompts and select Continue to Cancel.",
+    "Click Cancel Subscription to finalize."
+  ],
+  "dark_patterns": [
+    "Multiple pause-subscription and discounted retention interstitial screens before final confirm.",
+    "Third-party billed accounts (Apple, Roku, Amazon) redirect users away from self-serve web flow."
+  ],
+  "data_export_formats": [
+    "ZIP",
+    "JSON"
+  ],
+  "data_export_notes": "Hulu personal data access and deletion requests are handled through The Walt Disney Company Privacy Choices portal.",
+  "data_export_url": "https://privacy.thewaltdisneycompany.com/en/",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline all pause, promotional credit, or bundle offers. Process my Hulu cancellation immediately and send written confirmation as required under state automatic renewal laws (Cal. Bus. & Prof. Code § 17602, N.Y. Gen. Bus. Law § 527-a).",
+  "service_id": "s002",
+  "service_name": "Hulu",
+  "service_slug": "hulu",
+  "source_sha256": "c9f103239c3ac1abc1b14d359f8084eb883bcc6d440f39fa98a16a400775d9a0",
+  "source_url": "https://help.hulu.com/article/hulu-cancel-hulu-subscription",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

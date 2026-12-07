@@ -1,0 +1,32 @@
+{
+  "item_id": "s090",
+  "title": "Free Unsubscribe & Data-Export Playbook Record S090",
+  "points": 12,
+  "agree": 2,
+  "slot_path": "data/s090/data.json",
+  "detail": {
+    "summary": "Extract one canonical byte-deterministic data.json record for slot s090 (blind agreement = 2, CC0-1.0, attested_original: true).",
+    "effort": "heavy",
+    "tier": "hero",
+    "measures": [
+      "canonical data.json",
+      "blind agreement = 2",
+      "CC0-1.0 only",
+      "attested_original: true"
+    ]
+  },
+  "spec": {
+    "tier": "hero",
+    "agree": 2,
+    "canonical_file": "data.json",
+    "allowed_licences": [
+      "CC0-1.0"
+    ],
+    "require_attested_original": true,
+    "limits": {
+      "max_bytes": 65536,
+      "sorted_keys": true,
+      "no_timestamps": true
+    }
+  }
+}

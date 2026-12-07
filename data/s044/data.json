@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "COSTCO",
+    "COSTCO WHSE",
+    "COSTCO.COM"
+  ],
+  "cancel_method": "phone",
+  "cancel_url": "https://www.costco.com/member-privileges-conditions.html",
+  "category": "Delivery/Retail",
+  "click_path": [
+    "To stop renewal online: sign in to Costco.com -> Account -> Renew Membership and turn Auto-Renew off.",
+    "For immediate cancellation and a full membership fee refund, call Member Services at 1-800-774-2678 or visit any Costco warehouse Membership counter with photo ID."
+  ],
+  "dark_patterns": [
+    "Website only allows turning off auto-renewal; immediate cancellation and refund require phone or in-person warehouse counter."
+  ],
+  "data_export_formats": [
+    "PDF (Receipts)",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Save Orders & Purchases warehouse receipts from Costco.com before closing; submit personal data access/deletion requests via Your Privacy Choices.",
+  "data_export_url": "https://www.costco.com/u/-/privacyoptout",
+  "difficulty": "hard",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am canceling my Costco membership under Costco satisfaction guarantee and request a full membership refund confirmation.",
+  "service_id": "s044",
+  "service_name": "Costco Membership",
+  "service_slug": "costco",
+  "source_sha256": "c7c280f8554d02dc140e4eed3c217c008214b8b35785007f68f9990eb96cfa7c",
+  "source_url": "https://www.costco.com/member-privileges-conditions.html",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

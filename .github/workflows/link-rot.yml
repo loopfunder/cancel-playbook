@@ -1,0 +1,29 @@
+name: link-rot
+
+on:
+  schedule:
+    - cron: '17 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: link-rot
+  cancel-in-progress: true
+
+jobs:
+  check-links:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Verify live official cancel, export, and source URLs
+        run: node tools/check-links.mjs

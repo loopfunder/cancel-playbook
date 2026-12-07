@@ -1,0 +1,42 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "AMAZON PRIME",
+    "AMZN*PRIME",
+    "PRIME*"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.amazon.com/mc",
+  "category": "Delivery/Retail",
+  "click_path": [
+    "Log in at amazon.com/mc (Manage Prime Membership).",
+    "Click Update, cancel and more -> End Membership.",
+    "Click through the three confirmation/benefit-warning pages (Remind Me Later / Keep My Benefits / Continue to Cancel).",
+    "Click End Membership on the final step and verify email receipt."
+  ],
+  "dark_patterns": [
+    "Multi-page Iliadic confirmation loop featuring prominent yellow Keep My Benefits and Remind Me Later buttons."
+  ],
+  "data_export_formats": [
+    "CSV",
+    "ZIP",
+    "JSON"
+  ],
+  "data_export_notes": "Request Your Orders, Prime Video history, and account data archive at amazon.com/gp/privacycentral/dsar/preview.html.",
+  "data_export_url": "https://www.amazon.com/gp/privacycentral/dsar/preview.html",
+  "difficulty": "medium",
+  "http_status": 403,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline all Prime reminders and discounted offers. End my Amazon Prime membership immediately and issue written confirmation per CA Bus. & Prof. Code § 17602 and NY Gen. Bus. Law § 527-a.",
+  "service_id": "s043",
+  "service_name": "Amazon Prime",
+  "service_slug": "amazon-prime",
+  "source_sha256": "ba53d1018d2dd91a156568fba7a8dc1eb805cf93fd94978099b88f8bf0faaa54",
+  "source_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

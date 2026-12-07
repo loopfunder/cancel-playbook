@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "NINTENDO",
+    "NINTENDO OF AMERICA"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/41196",
+  "category": "Gaming",
+  "click_path": [
+    "Log in at accounts.nintendo.com -> Shop Menu -> Subscriptions (or open eShop on Switch -> User Icon -> Nintendo Switch Online).",
+    "Click Turn Off Automatic Renewal at least 48 hours before expiration.",
+    "Confirm cancellation."
+  ],
+  "dark_patterns": [
+    "Requires turning off auto-renewal at least 48 hours before expiration.",
+    "Cloud Save backups expire after a 180-day grace window if membership lapses."
+  ],
+  "data_export_formats": [
+    "Local Switch Save Data",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Ensure Switch game saves are stored locally on the console (not Cloud-only) before the 180-day post-cancellation purge window; request account records via Nintendo Privacy Policy.",
+  "data_export_url": "https://www.nintendo.com/us/privacy-policy/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Turn off automatic renewal for my Nintendo Switch Online membership immediately and confirm via email.",
+  "service_id": "s051",
+  "service_name": "Nintendo Switch Online",
+  "service_slug": "nintendo-switch-online",
+  "source_sha256": "eac9ae0f3154be1e7989c54301a74799335e53e742fe9d35d595b8d085deae2f",
+  "source_url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/41196",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "BLIZZARD",
+    "BLIZZARD ENT",
+    "BATTLE.NET"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://us.forums.blizzard.com/en/wow/t/cancel-subscription/1183231",
+  "category": "Gaming",
+  "click_path": [
+    "Sign in at account.battle.net/games.",
+    "Select your World of Warcraft subscription under Active Game Accounts.",
+    "Click Manage -> Cancel Subscription and confirm."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "HTML",
+    "JSON",
+    "ZIP"
+  ],
+  "data_export_notes": "Submit a Data Request inside Battle.net Account Settings -> Privacy & Communication to download a full Battle.net account archive.",
+  "data_export_url": "https://www.blizzard.com/en-us/legal/a4380ee5-5c8d-4e3b-83b7-ea26d01a9918/blizzard-entertainment-online-privacy-policy",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Cancel recurring billing for my World of Warcraft subscription immediately while preserving character data.",
+  "service_id": "s054",
+  "service_name": "World of Warcraft",
+  "service_slug": "world-of-warcraft",
+  "source_sha256": "dba86b2019eacf1dfab1809ebb8c0799b41179897d71fec93af07e045a9e7632",
+  "source_url": "https://www.blizzard.com/en-us/legal/a4380ee5-5c8d-4e3b-83b7-ea26d01a9918/blizzard-entertainment-online-privacy-policy",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

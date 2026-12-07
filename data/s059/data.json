@@ -1,0 +1,37 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "QUICKEN",
+    "SIMPLIFI",
+    "QUICKEN INC"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.quicken.com/my-account/",
+  "category": "Personal Finance",
+  "click_path": [
+    "Sign in at quicken.com/my-account.",
+    "Go to Subscriptions -> Manage Subscription.",
+    "Click Cancel Renewal and confirm."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "CSV"
+  ],
+  "data_export_notes": "Export all account transactions to CSV from Transactions -> Export in the Simplifi web app before your subscription period expires.",
+  "data_export_url": "https://support.simplifi.quicken.com/en/articles/3404263-how-to-export-transactions-from-quicken-simplifi",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Cancel automatic renewal on my Quicken Simplifi subscription and confirm via email under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s059",
+  "service_name": "Quicken Simplifi",
+  "service_slug": "quicken-simplifi",
+  "source_sha256": "797241539b9fd392470dcaeb93fb6238ece20fbb6855ddc7dec5ce7a7a9b6a67",
+  "source_url": "https://support.simplifi.quicken.com/en/articles/3412542-how-to-cancel-and-get-a-refund-for-quicken-simplifi",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

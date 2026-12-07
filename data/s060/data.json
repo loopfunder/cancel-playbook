@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "ACORNS",
+    "ACORNS INVEST",
+    "ACORNS GROW"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://app.acorns.com/settings",
+  "category": "Personal Finance",
+  "click_path": [
+    "Sign in at app.acorns.com/settings (or Acorns mobile app -> Profile -> Settings).",
+    "Select My Subscription -> Manage Subscription -> Cancel Subscription.",
+    "Note: Ensure an active linked checking account exists and close Invest/Later accounts separately if zeroing out balances."
+  ],
+  "dark_patterns": [
+    "Users often think canceling subscription liquidates or closes Invest/Later accounts (or vice versa), leaving monthly fees or open holdings."
+  ],
+  "data_export_formats": [
+    "PDF (Statements & 1099s)",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Download monthly statements and tax 1099 forms under Settings -> Account Statements & Tax Forms prior to account closure.",
+  "data_export_url": "https://www.acorns.com/privacy/",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Cancel my Acorns recurring subscription immediately and confirm whether any open investment or retirement accounts require separate closure notice.",
+  "service_id": "s060",
+  "service_name": "Acorns",
+  "service_slug": "acorns",
+  "source_sha256": "672b84ddcfe7ec9a900af503266ee39cbd26983b79e0737399c5ada1156d365d",
+  "source_url": "https://support.acorns.com/hc/en-us/articles/How-do-I-cancel-my-Acorns-Subscription",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

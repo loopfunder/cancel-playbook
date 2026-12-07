@@ -1,0 +1,46 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "ADOBE",
+    "ADOBE *CREATIVE",
+    "ADOBE SYSTEMS",
+    "ADOBE INC"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://account.adobe.com/plans",
+  "category": "SaaS/AI/Productivity",
+  "click_path": [
+    "Sign in at account.adobe.com/plans.",
+    "Click Manage plan next to Creative Cloud, then click Cancel your plan.",
+    "Step through the cancellation survey and multiple retention/discount screens.",
+    "Watch closely for an Early Termination Fee notice on annual-paid-monthly plans.",
+    "Click Confirm cancellation and save confirmation email."
+  ],
+  "dark_patterns": [
+    "Charges up to 50% of remaining annual contract obligation as an early termination fee on Annual, paid monthly plans after 14 days.",
+    "Multi-step retention funnel with discounted months and plan-switch offers before the final confirmation button."
+  ],
+  "data_export_formats": [
+    "Original Files (PSD/AI/RAW)",
+    "ZIP",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Back up local Creative Cloud sync folders, Lightroom Originals, and Adobe Fonts/Cloud Documents before downgrading, as cloud storage drops to the free quota.",
+  "data_export_url": "https://www.adobe.com/privacy/policy.html",
+  "difficulty": "hard",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am canceling my Adobe Creative Cloud plan immediately and decline all promotional offers, discounted months, or plan switches. Provide written confirmation and itemized notice of any claimed termination charge under CA Bus. & Prof. Code § 17602 and NY Gen. Bus. Law § 527-a.",
+  "service_id": "s013",
+  "service_name": "Adobe Creative Cloud",
+  "service_slug": "adobe-creative-cloud",
+  "source_sha256": "5e63da453a2eaf127e247cb3a84e634e13d671270a897282ccfd1003cc6d4da0",
+  "source_url": "https://www.adobe.com/privacy/policy.html",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "FTC Civil Enforcement Context on Early Termination Disclosures",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

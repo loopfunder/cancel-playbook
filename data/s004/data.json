@@ -1,0 +1,42 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "MAX.COM",
+    "HBOMAX",
+    "HBO MAX",
+    "WARNERMEDIA"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://auth.max.com/subscription",
+  "category": "Streaming/Video",
+  "click_path": [
+    "Open auth.max.com/subscription and sign in with your Max credentials.",
+    "Locate your active billing provider and click Cancel Your Subscription.",
+    "Skip pause or discounted annual upgrade offers.",
+    "Click Confirm Cancellation and save the confirmation timestamp."
+  ],
+  "dark_patterns": [
+    "Promotional downgrade and pause modals interrupt the cancellation flow.",
+    "Billed-through partner plans (Apple, Roku, YouTube TV, cable) block web cancellation."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Warner Bros. Discovery processes Individual Rights Requests (access copy and deletion) via the WBD Privacy Center.",
+  "data_export_url": "https://www.wbdprivacy.com/policycenter/b2c/",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I reject any retention discount or temporary pause. Terminate recurring billing on my Max subscription at the end of the current period and send email confirmation per CA Bus. & Prof. Code § 17602.",
+  "service_id": "s004",
+  "service_name": "Max",
+  "service_slug": "max",
+  "source_sha256": "6290a9265406ec559731a420f516c191c56fc00d5828ef5ccd4e25fe76185a36",
+  "source_url": "https://help.max.com/us/Answer/Detail/000002535",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

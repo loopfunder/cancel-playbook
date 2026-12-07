@@ -1,0 +1,38 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "EA *PLAY",
+    "ELECTRONIC ARTS",
+    "ORIGIN.COM"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.ea.com/ea-play",
+  "category": "Gaming",
+  "click_path": [
+    "Sign in at myaccount.ea.com (or Steam/PlayStation/Xbox if billed via console store).",
+    "Open the Subscriptions and Memberships tab.",
+    "Click Cancel Membership and confirm."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "JSON",
+    "ZIP"
+  ],
+  "data_export_notes": "Sign in at myaccount.ea.com -> Privacy Settings -> Download My EA Data to receive an archive of your account, stats, and purchases.",
+  "data_export_url": "https://help.ea.com/en/articles/ea-account/access-your-ea-account-data/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Cancel my EA Play membership auto-renewal immediately and send written confirmation.",
+  "service_id": "s053",
+  "service_name": "EA Play",
+  "service_slug": "ea-play",
+  "source_sha256": "b5aed55fef8f93395d415e62a745595018166dbea3fe0741718b40ce74af1f2a",
+  "source_url": "https://help.ea.com/en/articles/ea-account/how-to-cancel-ea-play/",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

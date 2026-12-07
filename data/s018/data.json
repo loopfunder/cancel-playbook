@@ -1,0 +1,38 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "1PASSWORD",
+    "AGILEBITS",
+    "1PASSWORD.COM"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://my.1password.com/billing",
+  "category": "SaaS/AI/Productivity",
+  "click_path": [
+    "Sign in at my.1password.com/billing.",
+    "Select Subscription / Billing in the sidebar.",
+    "Click Freeze or Cancel subscription and confirm."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "1PUX",
+    "CSV"
+  ],
+  "data_export_notes": "Frozen accounts remain readable for exporting vaults via the 1Password desktop app (File -> Export -> .1pux or .csv). Store exported plaintext securely.",
+  "data_export_url": "https://support.1password.com/export/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Confirm cancellation of my 1Password subscription at the end of the current billing term. Leave vaults read-only for data export.",
+  "service_id": "s018",
+  "service_name": "1Password",
+  "service_slug": "1password",
+  "source_sha256": "dfb3ce54cd960cef2dcc2b32361cb364d2c353e5f90ce8d2dccf9b8e7fd77c45",
+  "source_url": "https://support.1password.com/manage-subscription/",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

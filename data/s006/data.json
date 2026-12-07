@@ -1,0 +1,43 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "GOOGLE *YOUTUBETV",
+    "YOUTUBE TV",
+    "YOUTUBETV"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://tv.youtube.com/settings/membership",
+  "category": "Streaming/Video",
+  "click_path": [
+    "Open tv.youtube.com/settings/membership on desktop or mobile web.",
+    "Click Manage next to your Base Plan or add-on packages.",
+    "Choose Cancel membership (do not choose Pause unless intended).",
+    "Confirm cancellation reason and verify email receipt."
+  ],
+  "dark_patterns": [
+    "Defaults prominently toward Pause membership instead of Cancel membership."
+  ],
+  "data_export_formats": [
+    "JSON",
+    "HTML",
+    "CSV",
+    "ZIP"
+  ],
+  "data_export_notes": "Full watch history, DVR library metadata, and search logs export cleanly via Google Takeout under YouTube and YouTube Music.",
+  "data_export_url": "https://takeout.google.com/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am choosing full cancellation rather than a pause on YouTube TV. Confirm termination of auto-renewal in writing pursuant to CA Bus. & Prof. Code § 17602.",
+  "service_id": "s006",
+  "service_name": "YouTube TV",
+  "service_slug": "youtube-tv",
+  "source_sha256": "b02bd4ec2bdea6d45ca7af1de0bfde903a78717330a3254db8cc1e649a9f51ce",
+  "source_url": "https://support.google.com/youtubetv/answer/7129668",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,44 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "CANVA",
+    "CANVA*",
+    "CANVA PTY"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.canva.com/settings/billing-and-plans",
+  "category": "SaaS/AI/Productivity",
+  "click_path": [
+    "Sign in at canva.com and go to Settings -> Billing & plans.",
+    "Click the three-dot menu next to your Canva Pro or Teams plan.",
+    "Select Cancel plan, step through pause/discount offers, and confirm cancellation."
+  ],
+  "dark_patterns": [
+    "Offers a multi-month pause or discounted extension inside the cancellation flow.",
+    "Brand Kit folders and Pro elements watermark or lock after downgrade if not exported first."
+  ],
+  "data_export_formats": [
+    "PNG",
+    "PDF",
+    "SVG",
+    "MP4",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Download active designs as high-res PDF, SVG, or PNG before downgrading; request full account data archive via Canva Privacy Policy.",
+  "data_export_url": "https://www.canva.com/policies/privacy-policy/",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline any pause or discounted Canva Pro offer. Cancel my recurring plan immediately and confirm via email under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s016",
+  "service_name": "Canva",
+  "service_slug": "canva",
+  "source_sha256": "5477dff61ceea78b7ba04e5ff4a74e736ca83c93ea0667e113aeac443af52584",
+  "source_url": "https://www.canva.com/policies/privacy-policy/",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

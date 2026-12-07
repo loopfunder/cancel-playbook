@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "EQUINOX",
+    "EQUINOX FITNESS",
+    "EQX"
+  ],
+  "cancel_method": "email_or_mail",
+  "cancel_url": "https://www.equinox.com/landing/getintouch",
+  "category": "Fitness/Gyms",
+  "click_path": [
+    "Review your 12-month initial commitment status and 45-day notice terms in your Equinox agreement.",
+    "Submit written cancellation notice via email to Concierge@Equinox.com / Cancellations@Equinox.com or through your club Member Services desk.",
+    "Keep a timestamped copy of your written notice and request written email confirmation of your last billing cycle."
+  ],
+  "dark_patterns": [
+    "Requires written notice up to 45 days in advance depending on contract terms and restricts pure self-serve cancel buttons for club memberships.",
+    "Minimum 12-month lock-in terms on initial agreements."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Request member check-in logs and account data under the Equinox Privacy Policy rights portal.",
+  "data_export_url": "https://www.equinox.com/privacy",
+  "difficulty": "hard",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Please treat this written notice as my formal cancellation of my Equinox membership effective at the earliest permitted billing date. Decline any freeze or transfer fee alternatives and provide written confirmation of termination under NY Gen. Bus. Law § 527-a / § 620 and CA Bus. & Prof. Code § 17602.",
+  "service_id": "s021",
+  "service_name": "Equinox",
+  "service_slug": "equinox",
+  "source_sha256": "048de57e37ce1974ba43f5f6adf15c93e93425b819e757e774466b48066b843a",
+  "source_url": "https://www.equinox.com/terms",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "NY Health Club Services Law (N.Y. Gen. Bus. Law § 620)",
+    "CA Health Studio Services Contract Law"
+  ],
+  "verified_date": "2026-12-07"
+}

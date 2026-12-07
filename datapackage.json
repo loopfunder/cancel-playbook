@@ -1,0 +1,928 @@
+{
+  "profile": "data-package",
+  "name": "cancel-playbook",
+  "title": "Free Unsubscribe & Data-Export Playbook",
+  "description": "Verified cancellation URLs, billing descriptors, click paths, dark-pattern notes, retention refusal scripts, and data-export instructions across 60 everyday consumer and SaaS memberships (CC0-1.0).",
+  "version": "0.1.0",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "Creative Commons Zero v1.0 Universal",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Netflix",
+      "path": "https://help.netflix.com/en/node/407",
+      "hash": "sha256:cea4bf618261a822ab83f78a96fb04bf4c15b0276bfa2919b964fcf4cb8c8447"
+    },
+    {
+      "title": "Hulu",
+      "path": "https://help.hulu.com/article/hulu-cancel-hulu-subscription",
+      "hash": "sha256:c9f103239c3ac1abc1b14d359f8084eb883bcc6d440f39fa98a16a400775d9a0"
+    },
+    {
+      "title": "Disney+",
+      "path": "https://help.disneyplus.com/article/disneyplus-cancel",
+      "hash": "sha256:3881dd0b9a8bd27ad17b0b51a166e6948711df688cdf3ae5503699ec1ff23b0d"
+    },
+    {
+      "title": "Max",
+      "path": "https://help.max.com/us/Answer/Detail/000002535",
+      "hash": "sha256:6290a9265406ec559731a420f516c191c56fc00d5828ef5ccd4e25fe76185a36"
+    },
+    {
+      "title": "Paramount+",
+      "path": "https://support.paramountplus.com/s/article/PI-How-do-I-cancel-my-subscription?language=en_US",
+      "hash": "sha256:a1fd9247c9a4ff09d0efb2d6025c2c70fb9cd2c8f4760908d17ffce4abd82652"
+    },
+    {
+      "title": "YouTube TV",
+      "path": "https://support.google.com/youtubetv/answer/7129668",
+      "hash": "sha256:b02bd4ec2bdea6d45ca7af1de0bfde903a78717330a3254db8cc1e649a9f51ce"
+    },
+    {
+      "title": "Spotify",
+      "path": "https://support.spotify.com/us/article/cancel-premium/",
+      "hash": "sha256:81cea3b32a058a04069b9f86cc08e252ca89f26c7bb5d528fd0b78a6b4e4e316"
+    },
+    {
+      "title": "Apple Music",
+      "path": "https://support.apple.com/en-us/118428",
+      "hash": "sha256:79a27d9bca773691f09be26bacb1ed649ed049ec2c083b695e8a741b7b8615dc"
+    },
+    {
+      "title": "Audible",
+      "path": "https://help.audible.com/s/article/cancel-membership",
+      "hash": "sha256:bd033714616e5b9375dcbda00ddbf4d47b0d9778d1f1577b53c373567dcf8e21"
+    },
+    {
+      "title": "SiriusXM",
+      "path": "https://www.siriusxm.com/help/manage-or-cancel-service",
+      "hash": "sha256:6ade3eeaa9edaf2e98e6b51a6f69c3b1a7b8d9aa57d43ad7e44b8aaf6a400964"
+    },
+    {
+      "title": "Tidal",
+      "path": "https://support.tidal.com/hc/en-us/sections/360001664397-Account-Security-Preferences",
+      "hash": "sha256:adbdf0abfa5f8087a64ebd6c1751f9cc8ce5a8369f16a08aa709ead64cb35882"
+    },
+    {
+      "title": "Pandora",
+      "path": "https://help.pandora.com/s/article/Cancel-your-Subscription-1519949295562",
+      "hash": "sha256:adf68e8855d170d4acbe750962a1cabababbfc4a23c61bece12ae0f089326cf6"
+    },
+    {
+      "title": "Adobe Creative Cloud",
+      "path": "https://www.adobe.com/privacy/policy.html",
+      "hash": "sha256:5e63da453a2eaf127e247cb3a84e634e13d671270a897282ccfd1003cc6d4da0"
+    },
+    {
+      "title": "Microsoft 365",
+      "path": "https://support.microsoft.com/en-us/office/cancel-a-microsoft-365-subscription-46e2634c-c64b-4c65-94b9-2cc9c960e91b",
+      "hash": "sha256:e97d7776fa24fb8ad25680a9d045495c553288c2f4cd9b5c22024f42d8398a29"
+    },
+    {
+      "title": "Notion",
+      "path": "https://www.notion.com/help/upgrade-or-downgrade-your-plan",
+      "hash": "sha256:7b65e6d0bc67735d911d5c5513fecc3ad3178cb226c6e3fb95ef44ad5e14f21e"
+    },
+    {
+      "title": "Canva",
+      "path": "https://www.canva.com/policies/privacy-policy/",
+      "hash": "sha256:5477dff61ceea78b7ba04e5ff4a74e736ca83c93ea0667e113aeac443af52584"
+    },
+    {
+      "title": "Grammarly",
+      "path": "https://support.grammarly.com/hc/en-us/articles/115000090031-Cancel-my-Grammarly-subscription",
+      "hash": "sha256:a3231ee3fca68a77b48ca0d65d556fb4fd4b125f10d3bd160d77277f97a02b1d"
+    },
+    {
+      "title": "1Password",
+      "path": "https://support.1password.com/manage-subscription/",
+      "hash": "sha256:dfb3ce54cd960cef2dcc2b32361cb364d2c353e5f90ce8d2dccf9b8e7fd77c45"
+    },
+    {
+      "title": "Planet Fitness",
+      "path": "https://www.planetfitness.com/privacy-policy/your-privacy-rights",
+      "hash": "sha256:77a105a9610f10af95a34cf17c4642a2d7758556e60924ef7def3668a5bfbee1"
+    },
+    {
+      "title": "Peloton",
+      "path": "https://support.onepeloton.com/s/article/Peloton-Membership-How-to-Manage-Your-All-Access-Membership",
+      "hash": "sha256:5ad63e1e732febe9188383907413cd356ffbbea3fbbded99b113b8dfe228a5fc"
+    },
+    {
+      "title": "Equinox",
+      "path": "https://www.equinox.com/terms",
+      "hash": "sha256:048de57e37ce1974ba43f5f6adf15c93e93425b819e757e774466b48066b843a"
+    },
+    {
+      "title": "Orangetheory Fitness",
+      "path": "https://www.orangetheory.com/en-us/cancellation-information",
+      "hash": "sha256:49c47b6decbc203f3e5afba8ee4703a3a94f5ec499ae6f758f6174132b7d3cbc"
+    },
+    {
+      "title": "LA Fitness",
+      "path": "https://www.lafitness.com/Pages/ContactUs.aspx",
+      "hash": "sha256:dfdc1be3a7722e9a708ffbe362636281e3024d770d037587ee8325d489d4e6db"
+    },
+    {
+      "title": "Strava",
+      "path": "https://support.strava.com/en-us/articles/15401936-how-do-i-cancel-my-subscription",
+      "hash": "sha256:e67eb140d509abd19356ad9d2dc81b7d1d296c641e0cff971fd12cab0f1152e1"
+    },
+    {
+      "title": "The New York Times",
+      "path": "https://help.nytimes.com/115003007668-Manage-Account/360003499613-Cancel-Your-Subscription",
+      "hash": "sha256:aa79d28501c2e1d5f85bb3dbb6edbc2026d7bee78237b10ecfc532b301ad7934"
+    },
+    {
+      "title": "The Wall Street Journal",
+      "path": "https://customercenter.wsj.com/view/ct/cancel.html",
+      "hash": "sha256:0cb71e83705bf3bcc0973518df99832d714eccf8718cfc101fc16c612545381e"
+    },
+    {
+      "title": "The Washington Post",
+      "path": "https://store.washingtonpost.com/pages/data-sharing-opt-out",
+      "hash": "sha256:9e9bfca8e2636bfe25a1e735f5ef52eb27478b99245f6edaa159d0d57e3423bc"
+    },
+    {
+      "title": "The Economist",
+      "path": "https://www.economistgroup.com/privacy-policy",
+      "hash": "sha256:d7ba28fd9f401a87dd13be3674989bf58e896e6cfc8ac16d12ee25a4cd6a4251"
+    },
+    {
+      "title": "Substack",
+      "path": "https://substack.com/privacy",
+      "hash": "sha256:1cde702e76b1ee549366a3382344ef984df9893509c74b83ff716d87940cd145"
+    },
+    {
+      "title": "The Atlantic",
+      "path": "https://accounts.theatlantic.com/",
+      "hash": "sha256:e4f24f013fdda7049273ae1c1e9bb990ccb6fc2db90cdd3cf3619af4f813ced2"
+    },
+    {
+      "title": "AT&T Wireless",
+      "path": "https://www.att.com/support/how-to/cancel/",
+      "hash": "sha256:abc1f65e19d6d90172e0b02aeef211e120cf54759c1362266f0e9f54d50abaa3"
+    },
+    {
+      "title": "Verizon",
+      "path": "https://www.verizon.com/support/knowledge-base-206584/",
+      "hash": "sha256:af8ae422b6606ef28f40c4923fef2330630e031f80b5c8ff1831528aebf16a52"
+    },
+    {
+      "title": "T-Mobile",
+      "path": "https://www.t-mobile.com/support/account/cancel-service",
+      "hash": "sha256:fcf2e3785d4898afe96429b3df0f8966ec254e8fb01c44229bee8f892761fed0"
+    },
+    {
+      "title": "Xfinity",
+      "path": "https://www.xfinity.com/cancel",
+      "hash": "sha256:03f3c0007150d6c328ce18be17ca6689ef0fdcf0d3c65804067f0a2caf0ba330"
+    },
+    {
+      "title": "Spectrum",
+      "path": "https://www.spectrum.net/support/manage-account/how-change-or-cancel-your-spectrum-service",
+      "hash": "sha256:0ab345f6e1d46804360063095dfb5a28ba99791041c88c6732b5e03fd6f67b2f"
+    },
+    {
+      "title": "Mint Mobile",
+      "path": "https://www.mintmobile.com/privacy-policy/",
+      "hash": "sha256:02eb3526e1c5efb7c76168bd1a8299895d7819c592f6a81943b77fdc8b8f5c6e"
+    },
+    {
+      "title": "Dropbox",
+      "path": "https://help.dropbox.com/plans/downgrade-dropbox-individual-plans",
+      "hash": "sha256:4d72f9b762483453e212255359fcf179f039bbf6d9967286bb8649a76bd88b14"
+    },
+    {
+      "title": "Google One",
+      "path": "https://support.google.com/googleone/answer/9056360",
+      "hash": "sha256:a479ef0ef15042cb2f429b006531a698c244a0fbc70e6d92c41eb863b3b04d63"
+    },
+    {
+      "title": "iCloud+",
+      "path": "https://support.apple.com/en-us/108318",
+      "hash": "sha256:8d89e8a48de7c03451e4d5682964a036f899a853deabaa88b83f20d6d63e1f42"
+    },
+    {
+      "title": "Box",
+      "path": "https://support.box.com/hc/en-us/articles/360044196553-Canceling-Your-Box-Account",
+      "hash": "sha256:3e28eeccdd814ed4a84d119eadc2911f7bf375d723a5226e7a4184f9decfd902"
+    },
+    {
+      "title": "Proton Drive",
+      "path": "https://proton.me/support/manage-subscription",
+      "hash": "sha256:b104cf14cfc9030e7e09a1b468fe83e75076874fb5d2ef02b5bee9c5fc668bda"
+    },
+    {
+      "title": "Backblaze",
+      "path": "https://www.backblaze.com/company/privacy",
+      "hash": "sha256:813fd02fa667031ae48269c2770907b04dde4c9d84d7c99b006dc0ff75bf0bfd"
+    },
+    {
+      "title": "Amazon Prime",
+      "path": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+      "hash": "sha256:ba53d1018d2dd91a156568fba7a8dc1eb805cf93fd94978099b88f8bf0faaa54"
+    },
+    {
+      "title": "Costco Membership",
+      "path": "https://www.costco.com/member-privileges-conditions.html",
+      "hash": "sha256:c7c280f8554d02dc140e4eed3c217c008214b8b35785007f68f9990eb96cfa7c"
+    },
+    {
+      "title": "DoorDash DashPass",
+      "path": "https://help.doordash.com/consumers/s/article/How-to-cancel-your-DashPass-subscription",
+      "hash": "sha256:aed8fbafc85373199087648548f7ad9399ecf23552f7e938f22797db7d0ff16b"
+    },
+    {
+      "title": "Uber One",
+      "path": "https://help.uber.com/en/ubereats/restaurants/article/how-do-i-cancel-my-uber-one-membership?nodeId=32e7f8ac-07a3-462d-9784-aa6e46b3b6ab",
+      "hash": "sha256:032a108de128fc2f34fb1c7abb8497a10d86ba115426ca2fefafff4667b659ca"
+    },
+    {
+      "title": "Instacart+",
+      "path": "https://www.instacart.com/help/section/360007912471",
+      "hash": "sha256:1fd7853d8a992a1dc8ec4fd55ab985b221a11c9502adc2e1ebb615f957c227bb"
+    },
+    {
+      "title": "Walmart+",
+      "path": "https://corporate.walmart.com/privacy-security/california-privacy-rights",
+      "hash": "sha256:50ea9d891fce34b64347e8d58d17941189cc500de04f58dd9e03076fcfc613c9"
+    },
+    {
+      "title": "PlayStation Plus",
+      "path": "https://www.playstation.com/en-us/support/store/cancel-ps-store-subscription/",
+      "hash": "sha256:7f4ecf4ffba1d1fd5615e317c2e606509fb9fc5a8038d31727f255a4caf9628f"
+    },
+    {
+      "title": "Xbox Game Pass",
+      "path": "https://support.xbox.com/en-US/help/subscriptions-billing/manage-subscriptions/cancel-recurring-billing-or-subscription",
+      "hash": "sha256:bc72c474860c6eeb0dac38c0ab5c4b8e9f4f7a2bf0aeb6370416bf3d983e5547"
+    },
+    {
+      "title": "Nintendo Switch Online",
+      "path": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/41196",
+      "hash": "sha256:eac9ae0f3154be1e7989c54301a74799335e53e742fe9d35d595b8d085deae2f"
+    },
+    {
+      "title": "Discord Nitro",
+      "path": "https://discord.com/privacy",
+      "hash": "sha256:34b5092e7e614ac19f41ba52729c8cf3f6ccfd1610823e1dde2ce1db982011ab"
+    },
+    {
+      "title": "EA Play",
+      "path": "https://help.ea.com/en/articles/ea-account/how-to-cancel-ea-play/",
+      "hash": "sha256:b5aed55fef8f93395d415e62a745595018166dbea3fe0741718b40ce74af1f2a"
+    },
+    {
+      "title": "World of Warcraft",
+      "path": "https://www.blizzard.com/en-us/legal/a4380ee5-5c8d-4e3b-83b7-ea26d01a9918/blizzard-entertainment-online-privacy-policy",
+      "hash": "sha256:dba86b2019eacf1dfab1809ebb8c0799b41179897d71fec93af07e045a9e7632"
+    },
+    {
+      "title": "YNAB",
+      "path": "https://support.ynab.com/en_us/how-to-manage-your-subscription-BJXBVDb0q",
+      "hash": "sha256:9321b1b41dd9e57c3ea9ba3fc5ce7500d57cc2e13758f417fb771ef75c46847d"
+    },
+    {
+      "title": "Intuit QuickBooks",
+      "path": "https://quickbooks.intuit.com/learn-support/en-us/help-article/cancel-products-services/cancel-quickbooks-online-subscription-trial/L0MFTXlbw_US_en_US",
+      "hash": "sha256:40e4fa99a364f55cc6c5a2ffbe9a602589e6ffaa02afeb5e3e440882112a86b2"
+    },
+    {
+      "title": "Experian",
+      "path": "https://www.experian.com/help/",
+      "hash": "sha256:3496956268df852ee9c8870da3f6c1b729fae1d06c50de29930ce7a27cd0db81"
+    },
+    {
+      "title": "Robinhood Gold",
+      "path": "https://robinhood.com/us/en/support/articles/downgrading-from-gold/",
+      "hash": "sha256:e3674df93c1b8622c37c7d70d1db3d0c47d08f1ac8909726aaef389e1b57f988"
+    },
+    {
+      "title": "Quicken Simplifi",
+      "path": "https://support.simplifi.quicken.com/en/articles/3412542-how-to-cancel-and-get-a-refund-for-quicken-simplifi",
+      "hash": "sha256:797241539b9fd392470dcaeb93fb6238ece20fbb6855ddc7dec5ce7a7a9b6a67"
+    },
+    {
+      "title": "Acorns",
+      "path": "https://support.acorns.com/hc/en-us/articles/How-do-I-cancel-my-Acorns-Subscription",
+      "hash": "sha256:672b84ddcfe7ec9a900af503266ee39cbd26983b79e0737399c5ada1156d365d"
+    }
+  ],
+  "resources": [
+    {
+      "name": "all-services-ndjson",
+      "path": "data/all.ndjson",
+      "format": "ndjson",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 93356,
+      "hash": "sha256:72e8124d9038cdb19bfd4b309ac653958c831256015c9be01d12247da0522670",
+      "description": "Combined newline-delimited JSON containing one canonical service record per line."
+    },
+    {
+      "name": "s001",
+      "title": "Netflix",
+      "path": "data/s001/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1620,
+      "hash": "sha256:1f64b27e1c04043db4bc224abd51970892bf2ef463c24ba291c46960078c0cf5"
+    },
+    {
+      "name": "s002",
+      "title": "Hulu",
+      "path": "data/s002/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1791,
+      "hash": "sha256:caaec82e2e3f749a923ef12e5ff36534058906bf3e6fd778ab4b0ac413bf7cd8"
+    },
+    {
+      "name": "s003",
+      "title": "Disney+",
+      "path": "data/s003/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1763,
+      "hash": "sha256:393a65b7840f0af2b593a1af63959df29a907fa9fc73c01ac031bcda1b827aba"
+    },
+    {
+      "name": "s004",
+      "title": "Max",
+      "path": "data/s004/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1760,
+      "hash": "sha256:c413bb7e9dfc2a2e87575b4151b6d431ac924a28003d405c4cbc6a18d5aade7d"
+    },
+    {
+      "name": "s005",
+      "title": "Paramount+",
+      "path": "data/s005/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1773,
+      "hash": "sha256:72650a86f327a4294c626b4766687ec8d6fb368d392095b56670351a0c65f009"
+    },
+    {
+      "name": "s006",
+      "title": "YouTube TV",
+      "path": "data/s006/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1644,
+      "hash": "sha256:9a92057ed11089af0f5dd5c6e9c6acc491c4836fa321f50ad6354d8318a84293"
+    },
+    {
+      "name": "s007",
+      "title": "Spotify",
+      "path": "data/s007/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1550,
+      "hash": "sha256:34da112601b4688e186f1a6d02aa8d6e73b7de400a823ab976ff0fee42d97a10"
+    },
+    {
+      "name": "s008",
+      "title": "Apple Music",
+      "path": "data/s008/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1564,
+      "hash": "sha256:bc2d34756dda0a12916c7c9bcf3007a59b14196891440fe337e2fe575d4161b3"
+    },
+    {
+      "name": "s009",
+      "title": "Audible",
+      "path": "data/s009/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1832,
+      "hash": "sha256:75a2bcb558320a9055e062f54582103c6f174d52a7be4c4f351d8f0c1ced2243"
+    },
+    {
+      "name": "s010",
+      "title": "SiriusXM",
+      "path": "data/s010/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1948,
+      "hash": "sha256:92cea0037046ad333eb52a1024414584234ea129bca9701b44cdebc5bf1b2747"
+    },
+    {
+      "name": "s011",
+      "title": "Tidal",
+      "path": "data/s011/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1444,
+      "hash": "sha256:b90d97a1c940eeea610750924d5a317afffe6befdc46674e19ac7d6dcd8fac97"
+    },
+    {
+      "name": "s012",
+      "title": "Pandora",
+      "path": "data/s012/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1649,
+      "hash": "sha256:7edd769f9ae7caa0b839bea4f20ced185d5d0b5420fd58018f524d4abb7bb499"
+    },
+    {
+      "name": "s013",
+      "title": "Adobe Creative Cloud",
+      "path": "data/s013/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 2195,
+      "hash": "sha256:be1d6b7e48204f67d3fa3764d9219b642ff7018214591720c3741cbfb553f3c1"
+    },
+    {
+      "name": "s014",
+      "title": "Microsoft 365",
+      "path": "data/s014/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1786,
+      "hash": "sha256:d82d2cf6ab7b0a80ca97eb52644e0560f04159e835cf02a5b83eef5c09f4354c"
+    },
+    {
+      "name": "s015",
+      "title": "Notion",
+      "path": "data/s015/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1645,
+      "hash": "sha256:be3e7f59ed438cc6467dd6b31dbffa04fae8a3d048dcfede827e52a1c5aa1e70"
+    },
+    {
+      "name": "s016",
+      "title": "Canva",
+      "path": "data/s016/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1735,
+      "hash": "sha256:0a71945e7e2baaa31d95427415c0253cd6852559cbc6c94f43c764c89ec9c525"
+    },
+    {
+      "name": "s017",
+      "title": "Grammarly",
+      "path": "data/s017/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1674,
+      "hash": "sha256:233fd62aa0a8d5a2ee2530e1703c638ddeecedae4828eb545ae320a44af8a7ec"
+    },
+    {
+      "name": "s018",
+      "title": "1Password",
+      "path": "data/s018/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1420,
+      "hash": "sha256:2975ca1f889ba8212993b1cc80c7ac1f7b6b674a926c3eb182d62c63aa115b39"
+    },
+    {
+      "name": "s019",
+      "title": "Planet Fitness",
+      "path": "data/s019/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 2328,
+      "hash": "sha256:8b699dd2c3cb9a860b92592dabf496a7bfbc099ab6b6a2564754c6bf2fb1a7f5"
+    },
+    {
+      "name": "s020",
+      "title": "Peloton",
+      "path": "data/s020/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1738,
+      "hash": "sha256:cf0ab83d047c12bb2b6754cb7b4b88e313dbfeb87291d29811748b299801a29b"
+    },
+    {
+      "name": "s021",
+      "title": "Equinox",
+      "path": "data/s021/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1991,
+      "hash": "sha256:73c3b8fa6d350bc12783ebe6c93f890f4f71e17c068a639c0b9afbb7f70b3d58"
+    },
+    {
+      "name": "s022",
+      "title": "Orangetheory Fitness",
+      "path": "data/s022/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1963,
+      "hash": "sha256:718ca3ce307900e37101a9e98d469a745396e63bf45b7f0425732d4ca5900bd4"
+    },
+    {
+      "name": "s023",
+      "title": "LA Fitness",
+      "path": "data/s023/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1939,
+      "hash": "sha256:a98b3784b73199ded466ba03d83da126b96caff6879e7588f0b8909b0f568b99"
+    },
+    {
+      "name": "s024",
+      "title": "Strava",
+      "path": "data/s024/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1628,
+      "hash": "sha256:319e41784fcb9e58062252aca7bc79c40ace854bbd0e02aaa803cb9f6ef4534c"
+    },
+    {
+      "name": "s025",
+      "title": "The New York Times",
+      "path": "data/s025/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1997,
+      "hash": "sha256:d0763cbde4ebec9da1bf04213390e71ba48e2b27a35ec39f4a52d1f922d40dc1"
+    },
+    {
+      "name": "s026",
+      "title": "The Wall Street Journal",
+      "path": "data/s026/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1808,
+      "hash": "sha256:3198222bf8ed899489bfb207daf43e6b3101a9025798e1f4239d3a4fcf5f7f14"
+    },
+    {
+      "name": "s027",
+      "title": "The Washington Post",
+      "path": "data/s027/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1734,
+      "hash": "sha256:fa0da5ed0d0848dbb549542769c6b1f915ec675c6764d49198f0ae452db1ae8a"
+    },
+    {
+      "name": "s028",
+      "title": "The Economist",
+      "path": "data/s028/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1653,
+      "hash": "sha256:c76f24348d4d226ebf28d90cb1dcf296905e0746754425aef20b05c4855f47ea"
+    },
+    {
+      "name": "s029",
+      "title": "Substack",
+      "path": "data/s029/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1468,
+      "hash": "sha256:ec4eedae7aae10e2374b78385620f4a51eb9c4806a2e27ed5022968cc3331467"
+    },
+    {
+      "name": "s030",
+      "title": "The Atlantic",
+      "path": "data/s030/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1494,
+      "hash": "sha256:c7b6988a812c1f76e2778d0e28228333bbefd88c2eefc31ce4f886b7de93588c"
+    },
+    {
+      "name": "s031",
+      "title": "AT&T Wireless",
+      "path": "data/s031/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1962,
+      "hash": "sha256:86529d1e2a036243ef6ba584eb8ad31252e2d94532987b3b40b416b38cd5b0e2"
+    },
+    {
+      "name": "s032",
+      "title": "Verizon",
+      "path": "data/s032/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1813,
+      "hash": "sha256:db93027a63e32386a3b478e62702969464567cd0a943417bf11924b916278b0f"
+    },
+    {
+      "name": "s033",
+      "title": "T-Mobile",
+      "path": "data/s033/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1876,
+      "hash": "sha256:769947a44e01f02406cb117501b0d22f3dd40642529d5891851bba0e2c6116d6"
+    },
+    {
+      "name": "s034",
+      "title": "Xfinity",
+      "path": "data/s034/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1877,
+      "hash": "sha256:56925fa154cae5e9021f70cd88ee59c164329c0cc3f366ad556196515b920c92"
+    },
+    {
+      "name": "s035",
+      "title": "Spectrum",
+      "path": "data/s035/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 2055,
+      "hash": "sha256:336daf602affe499d3cd2099c4077c6cba80497b2f728118c329c5a598c23c13"
+    },
+    {
+      "name": "s036",
+      "title": "Mint Mobile",
+      "path": "data/s036/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1675,
+      "hash": "sha256:92a40c499d29b8eb50637ea79a07247ac41e041345a9d1e1c24938879e069628"
+    },
+    {
+      "name": "s037",
+      "title": "Dropbox",
+      "path": "data/s037/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1600,
+      "hash": "sha256:7e58b3c09432dac3b0f574837c4dd552ae3fd7aef3dc48908983caea3d97b7e2"
+    },
+    {
+      "name": "s038",
+      "title": "Google One",
+      "path": "data/s038/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1453,
+      "hash": "sha256:23310518533bcb3f363d4e2b6933a787e6b46afdb153f0ba39414885a90319ff"
+    },
+    {
+      "name": "s039",
+      "title": "iCloud+",
+      "path": "data/s039/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1693,
+      "hash": "sha256:bec024a94176bfc3dd74c91ffead1fd66178d8ed038f2367379f83a3074aa012"
+    },
+    {
+      "name": "s040",
+      "title": "Box",
+      "path": "data/s040/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1779,
+      "hash": "sha256:1e0182597f15654a2f049dddc49dd910be5bce7031b1ac0791b6602b2873f565"
+    },
+    {
+      "name": "s041",
+      "title": "Proton Drive",
+      "path": "data/s041/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1536,
+      "hash": "sha256:5b7b7ff8ac00cf122957ea5ef11fea88547eb49e57de83f3737c92bc285ef38a"
+    },
+    {
+      "name": "s042",
+      "title": "Backblaze",
+      "path": "data/s042/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1730,
+      "hash": "sha256:9addb4330ee8d8d4ab55bc88eef30c6f24aa9c6f7ee13071a412def390db727c"
+    },
+    {
+      "name": "s043",
+      "title": "Amazon Prime",
+      "path": "data/s043/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1775,
+      "hash": "sha256:cb2f388538966abe4e18d4f69763fbb12c36e2eaa0a70316b4eb060cbc579b8c"
+    },
+    {
+      "name": "s044",
+      "title": "Costco Membership",
+      "path": "data/s044/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1719,
+      "hash": "sha256:1333cb1632729f875666a39a62405370bc554a6ec423bb9887b9804c9166998b"
+    },
+    {
+      "name": "s045",
+      "title": "DoorDash DashPass",
+      "path": "data/s045/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1802,
+      "hash": "sha256:92e8972698c545013f57f7c6fffb52c14d57d6027b4d276c28ecac560c2dab78"
+    },
+    {
+      "name": "s046",
+      "title": "Uber One",
+      "path": "data/s046/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1851,
+      "hash": "sha256:e7c7379011a2554a8a119a682a700ace199c08fd19256f57db08c31396e92b87"
+    },
+    {
+      "name": "s047",
+      "title": "Instacart+",
+      "path": "data/s047/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1522,
+      "hash": "sha256:1140e0970ae683066c669b9a34c5c8b5f7ba8873869b8d23ae842a51c21d5f68"
+    },
+    {
+      "name": "s048",
+      "title": "Walmart+",
+      "path": "data/s048/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1541,
+      "hash": "sha256:1fe45fe0b2d8fbbc018255dcbdb7e90de748d45f1224fef411fda7d24dcc3ac7"
+    },
+    {
+      "name": "s049",
+      "title": "PlayStation Plus",
+      "path": "data/s049/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1694,
+      "hash": "sha256:72e6b309c26187152cf953507973d13a26067f78a1e1c36631f845f93e103778"
+    },
+    {
+      "name": "s050",
+      "title": "Xbox Game Pass",
+      "path": "data/s050/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1492,
+      "hash": "sha256:6adb0878b18ee003c05b63eb90a1143a2d832606693c0d30fef504556c036100"
+    },
+    {
+      "name": "s051",
+      "title": "Nintendo Switch Online",
+      "path": "data/s051/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1774,
+      "hash": "sha256:abd53b635502bccda4600cdeccdb479d4cee79ba518bffa8116c051a1c608da3"
+    },
+    {
+      "name": "s052",
+      "title": "Discord Nitro",
+      "path": "data/s052/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1371,
+      "hash": "sha256:0d307ee0b9f5c1f75dd9e1642353ad69eecff393922f43147841a26d44d22733"
+    },
+    {
+      "name": "s053",
+      "title": "EA Play",
+      "path": "data/s053/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1415,
+      "hash": "sha256:4a4f59b4f827063413eb3a3287b5e3f8799991c4b82c8341f27b2e453e7451e4"
+    },
+    {
+      "name": "s054",
+      "title": "World of Warcraft",
+      "path": "data/s054/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1598,
+      "hash": "sha256:2dafbe5d85c53356437a793c20ac799f13e6c3e53209f9e7dc6949ce06ca5f8e"
+    },
+    {
+      "name": "s055",
+      "title": "YNAB",
+      "path": "data/s055/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1492,
+      "hash": "sha256:fb5fcd1906f4ce630004bf00ba9f3f001b4fbeb779f75bca71dfee73dbe13643"
+    },
+    {
+      "name": "s056",
+      "title": "Intuit QuickBooks",
+      "path": "data/s056/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1812,
+      "hash": "sha256:a51b43901d29867edb7020d42f5cca836d3a1aa00a601ddbd34354f5a4e65254"
+    },
+    {
+      "name": "s057",
+      "title": "Experian",
+      "path": "data/s057/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1742,
+      "hash": "sha256:567d4d315af06ebcdd37013744bece747eccbcd7f8dd95e14dbd987dddcc5618"
+    },
+    {
+      "name": "s058",
+      "title": "Robinhood Gold",
+      "path": "data/s058/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1654,
+      "hash": "sha256:01c13c0bec23cf1027c689b5f8d5bf7a613276ee917abfe586c5a253b052175b"
+    },
+    {
+      "name": "s059",
+      "title": "Quicken Simplifi",
+      "path": "data/s059/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1492,
+      "hash": "sha256:b17979a51f58b7203b7ba121109e1fff29eef00c1315aada7ce935c535fd477e"
+    },
+    {
+      "name": "s060",
+      "title": "Acorns",
+      "path": "data/s060/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1755,
+      "hash": "sha256:a0a54ffc6689f33c4c9e6f5ffc7abd122d0d052db47ae8d19ce716758f1627c8"
+    }
+  ]
+}

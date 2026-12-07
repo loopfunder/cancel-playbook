@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "AUDIBLE",
+    "AUDIBLE*"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.audible.com/account/overview",
+  "category": "Music/Audio",
+  "click_path": [
+    "Open audible.com/account/overview in a web browser (not the mobile app).",
+    "Click Cancel membership below your plan details.",
+    "Use all unused membership credits before confirming, as unspent credits forfeit on direct plans.",
+    "Decline discounted pause or 1-credit retention offers and click Confirm cancellation."
+  ],
+  "dark_patterns": [
+    "Unused monthly membership credits are forfeited immediately upon canceling a direct Audible plan.",
+    "Mobile app hides direct cancellation and shows multiple retention credit/pause offers on web."
+  ],
+  "data_export_formats": [
+    "ZIP",
+    "CSV"
+  ],
+  "data_export_notes": "Purchased audiobooks remain in your library permanently; request full account activity logs via Amazon Privacy Central.",
+  "data_export_url": "https://www.amazon.com/gp/privacycentral/dsar/preview.html",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I have reviewed my credit balance and decline all pause or discounted credit offers. Cancel my Audible membership immediately and email written confirmation per CA Bus. & Prof. Code § 17602.",
+  "service_id": "s009",
+  "service_name": "Audible",
+  "service_slug": "audible",
+  "source_sha256": "bd033714616e5b9375dcbda00ddbf4d47b0d9778d1f1577b53c373567dcf8e21",
+  "source_url": "https://help.audible.com/s/article/cancel-membership",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

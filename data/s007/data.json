@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "SPOTIFY",
+    "SPOTIFY USA",
+    "SPOTIFY P"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.spotify.com/account/overview/",
+  "category": "Music/Audio",
+  "click_path": [
+    "Log in at spotify.com/account/overview in any browser.",
+    "Scroll to Your plan and click Change plan (or Manage your subscription).",
+    "Scroll down to Spotify Free and click Cancel Premium.",
+    "Click Continue to cancel and Yes, cancel to finish."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "JSON",
+    "ZIP"
+  ],
+  "data_export_notes": "Self-serve Download your data button under Account -> Privacy Settings delivers playlists, streaming history, and library metadata in JSON.",
+  "data_export_url": "https://www.spotify.com/us/account/privacy/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am downgrading from Spotify Premium to Spotify Free and terminating recurring charges immediately. Please issue confirmation per CA Bus. & Prof. Code § 17602.",
+  "service_id": "s007",
+  "service_name": "Spotify",
+  "service_slug": "spotify",
+  "source_sha256": "81cea3b32a058a04069b9f86cc08e252ca89f26c7bb5d528fd0b78a6b4e4e316",
+  "source_url": "https://support.spotify.com/us/article/cancel-premium/",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

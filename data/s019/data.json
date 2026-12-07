@@ -1,0 +1,42 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "PLANET FITNESS",
+    "PF CLUB",
+    "PLNT FIT"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.planetfitness.com/about-planet-fitness/customer-service",
+  "category": "Fitness/Gyms",
+  "click_path": [
+    "Open Planet Fitness Customer Service / Member Login, sign into My Account -> Manage Membership, and check if Online Cancel is enabled for your home club.",
+    "If not enabled for your club state/franchise, transfer your home club to a CA location or submit cancellation in person at your home club.",
+    "Alternatively send a signed cancellation letter by USPS Certified Mail to your home club at least 7 days before the 17th billing draft.",
+    "Verify cancellation receipt and watch for annual fee draft dates."
+  ],
+  "dark_patterns": [
+    "Franchise locations outside ARL online-cancel states historically required in-person or certified mail cancellation.",
+    "Monthly draft cutoff dates (10th of the month) and separate annual fees can cause one extra charge if timed poorly."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Check-in history and membership agreements can be requested via Planet Fitness Your Privacy Rights webform.",
+  "data_export_url": "https://www.planetfitness.com/privacy-policy/your-privacy-rights",
+  "difficulty": "hard",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am giving formal notice to cancel my Planet Fitness membership immediately. Under California Bus. & Prof. Code § 17602 and New York Gen. Bus. Law § 527-a (or applicable state health club act), process this cancellation without requiring an in-club visit and confirm the final billing date in writing.",
+  "service_id": "s019",
+  "service_name": "Planet Fitness",
+  "service_slug": "planet-fitness",
+  "source_sha256": "77a105a9610f10af95a34cf17c4642a2d7758556e60924ef7def3668a5bfbee1",
+  "source_url": "https://www.planetfitness.com/privacy-policy/your-privacy-rights",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CA Health Studio Services Contract Law (Cal. Civ. Code § 1812.80)",
+    "NY Health Club Services Law (N.Y. Gen. Bus. Law § 620)"
+  ],
+  "verified_date": "2026-12-07"
+}

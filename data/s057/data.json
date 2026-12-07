@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "EXPERIAN",
+    "EXPERIAN*CREDIT",
+    "EXPERIAN CONSUMER"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.experian.com/help/",
+  "category": "Personal Finance",
+  "click_path": [
+    "Sign in at experian.com and open Membership / Account Settings.",
+    "Select Switch to Free Membership or Cancel Paid Membership.",
+    "If online downgrade option is unavailable for your legacy plan, call Experian Customer Support and record the confirmation number."
+  ],
+  "dark_patterns": [
+    "Prominent upsell prompts to upgrade from free credit monitoring into paid CreditWorks tiers."
+  ],
+  "data_export_formats": [
+    "PDF (Credit Report)",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Download your full credit report PDF inside Experian prior to downgrading, or request statutory FCRA disclosures and privacy records via experian.com/privacy/.",
+  "data_export_url": "https://www.experian.com/privacy/",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am downgrading my Experian membership to the free tier and canceling all paid CreditWorks/IdentityWorks billing immediately. Confirm in writing per CA Bus. & Prof. Code § 17602.",
+  "service_id": "s057",
+  "service_name": "Experian",
+  "service_slug": "experian",
+  "source_sha256": "3496956268df852ee9c8870da3f6c1b729fae1d06c50de29930ce7a27cd0db81",
+  "source_url": "https://www.experian.com/help/",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "Fair Credit Reporting Act (15 U.S.C. § 1681g)",
+    "CCPA/CPRA Right to Access"
+  ],
+  "verified_date": "2026-12-07"
+}

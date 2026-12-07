@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "DROPBOX",
+    "DROPBOX*",
+    "DROPBOX INC"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.dropbox.com/account/plan",
+  "category": "Cloud Storage",
+  "click_path": [
+    "Sign in at dropbox.com/account/plan.",
+    "Click Cancel plan at the bottom of the Plan tab.",
+    "Select reason and confirm downgrade to Dropbox Basic (2 GB free)."
+  ],
+  "dark_patterns": [
+    "Requires scrolling past storage loss warnings and multiple confirmation steps."
+  ],
+  "data_export_formats": [
+    "Original Files",
+    "ZIP"
+  ],
+  "data_export_notes": "Download entire folders as ZIPs from dropbox.com or use the desktop app with Make available offline enabled to copy all files locally before storage drops to 2 GB.",
+  "data_export_url": "https://help.dropbox.com/sync/download-entire-folders",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Downgrade my paid Dropbox plan to Dropbox Basic at the end of the current billing period and confirm cancellation in writing under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s037",
+  "service_name": "Dropbox",
+  "service_slug": "dropbox",
+  "source_sha256": "4d72f9b762483453e212255359fcf179f039bbf6d9967286bb8649a76bd88b14",
+  "source_url": "https://help.dropbox.com/plans/downgrade-dropbox-individual-plans",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

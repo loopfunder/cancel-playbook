@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "SIRIUSXM",
+    "SXM*",
+    "SIRIUS XM"
+  ],
+  "cancel_method": "chat",
+  "cancel_url": "https://care.siriusxm.com/",
+  "category": "Music/Audio",
+  "click_path": [
+    "Sign in at care.siriusxm.com or open the Manage or Cancel Service help page.",
+    "Check whether online cancel appears under Subscriptions; otherwise start live Cancel Chat or call 1-866-635-8641.",
+    "Firmly refuse promotional rate discounts and repeat Request to Cancel until a confirmation number is issued."
+  ],
+  "dark_patterns": [
+    "Frequently routes subscribers into live chat or phone retention queues with multi-step discount offers.",
+    "Auto-renews from promotional rates to full standard pricing unless explicitly canceled."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Submit data access, deletion, or opt-out requests through SiriusXM Your Privacy Choices links in the Privacy Policy.",
+  "data_export_url": "https://www.siriusxm.com/privacy-policy",
+  "difficulty": "phone_or_chat",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am canceling my SiriusXM subscription effective today. I decline all promotional rates, extended trials, and transfer offers. Under CA Bus. & Prof. Code § 17602 and NY Gen. Bus. Law § 527-a, process my cancellation immediately and provide a confirmation number.",
+  "service_id": "s010",
+  "service_name": "SiriusXM",
+  "service_slug": "siriusxm",
+  "source_sha256": "6ade3eeaa9edaf2e98e6b51a6f69c3b1a7b8d9aa57d43ad7e44b8aaf6a400964",
+  "source_url": "https://www.siriusxm.com/help/manage-or-cancel-service",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a) Online Cancel Mandate",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,42 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "DISNEY PLUS",
+    "DISNEYPLUS",
+    "DISNEY+"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.disneyplus.com/account",
+  "category": "Streaming/Video",
+  "click_path": [
+    "Log in at disneyplus.com/account in a desktop or mobile browser.",
+    "Select your active Disney+ plan under the Subscription section.",
+    "Click Cancel Subscription and step past the retention survey.",
+    "Select Complete Cancellation and verify confirmation email."
+  ],
+  "dark_patterns": [
+    "Pre-cancellation feedback survey and bundle-switch prompts add extra clicks.",
+    "App store and carrier-bundled subscriptions cannot be canceled from the Disney+ web portal."
+  ],
+  "data_export_formats": [
+    "ZIP",
+    "JSON"
+  ],
+  "data_export_notes": "Data export and deletion requests for MyDisney and Disney+ accounts are routed through the Disney Privacy Center.",
+  "data_export_url": "https://privacy.thewaltdisneycompany.com/en/",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Please cancel my Disney+ subscription without applying a pause or alternative tier. I expect immediate email confirmation pursuant to CA Bus. & Prof. Code § 17602 and NY Gen. Bus. Law § 527-a.",
+  "service_id": "s003",
+  "service_name": "Disney+",
+  "service_slug": "disney-plus",
+  "source_sha256": "3881dd0b9a8bd27ad17b0b51a166e6948711df688cdf3ae5503699ec1ff23b0d",
+  "source_url": "https://help.disneyplus.com/article/disneyplus-cancel",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

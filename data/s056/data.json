@@ -1,0 +1,42 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "INTUIT *QBOOKS",
+    "QUICKBOOKS",
+    "INTUIT"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://accounts.intuit.com/",
+  "category": "Personal Finance",
+  "click_path": [
+    "Sign in to QuickBooks Online as Master/Company Admin.",
+    "Click the Gear icon -> Account and settings -> Billing & subscription.",
+    "Click Cancel subscription (or Cancel online) and complete the exit flow."
+  ],
+  "dark_patterns": [
+    "Requires exporting company reports and lists manually before canceling because read-only retention eventually locks editing."
+  ],
+  "data_export_formats": [
+    "XLSX",
+    "CSV",
+    "PDF",
+    "ZIP"
+  ],
+  "data_export_notes": "Go to Gear -> Export data in QuickBooks Online to download General Ledger, Customers, Vendors, and Balances in Excel/CSV before closing, plus Intuit Privacy portal for full data archive.",
+  "data_export_url": "https://www.intuit.com/privacy/",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline any retention discounts. Cancel my QuickBooks Online subscription effective at period end and provide written confirmation under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s056",
+  "service_name": "Intuit QuickBooks",
+  "service_slug": "quickbooks",
+  "source_sha256": "40e4fa99a364f55cc6c5a2ffbe9a602589e6ffaa02afeb5e3e440882112a86b2",
+  "source_url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/cancel-products-services/cancel-quickbooks-online-subscription-trial/L0MFTXlbw_US_en_US",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

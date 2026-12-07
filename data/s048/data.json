@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "WALMART+",
+    "WALMART PLUS",
+    "WMT PLUS"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.walmart.com/account/plus/manage",
+  "category": "Delivery/Retail",
+  "click_path": [
+    "Sign in at walmart.com/account/plus/manage.",
+    "Select Manage membership under your Walmart+ plan.",
+    "Click Cancel membership and Confirm cancellation."
+  ],
+  "dark_patterns": [
+    "Displays savings counter and pause prompts before the confirm button."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Request a copy of order history and personal records through the Walmart Privacy Request portal.",
+  "data_export_url": "https://corporate.walmart.com/privacy-security/california-privacy-rights",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline any pause or promotional extension. Cancel my Walmart+ membership immediately and confirm via email per CA Bus. & Prof. Code § 17602.",
+  "service_id": "s048",
+  "service_name": "Walmart+",
+  "service_slug": "walmart-plus",
+  "source_sha256": "50ea9d891fce34b64347e8d58d17941189cc500de04f58dd9e03076fcfc613c9",
+  "source_url": "https://corporate.walmart.com/privacy-security/california-privacy-rights",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

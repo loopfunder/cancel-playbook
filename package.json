@@ -1,0 +1,22 @@
+{
+  "name": "cancel-playbook",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Free Unsubscribe & Data-Export Playbook — canonical, blind-agreed cancellation URLs, billing descriptors, click paths, dark-pattern notes, retention refusal scripts, and data-export documentation across 60 everyday consumer & SaaS subscriptions.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "check": "node tools/desk-check/local.mjs",
+    "build": "node tools/build-atlas.mjs",
+    "test": "node --test test/*.mjs",
+    "links": "node tools/check-links.mjs",
+    "shots": "node tools/render-shots.mjs",
+    "rubric": "node tools/gauntlet-rubric.mjs",
+    "registry": "node tools/registry/build-data-index.mjs --local",
+    "catalog": "node tools/remix/build-data-catalog.mjs --site dist/atlas --out dist/atlas/catalog.json",
+    "release": "node tools/remix/build-release.mjs"
+  }
+}

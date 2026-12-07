@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "MINT MOBILE",
+    "MINTMOBILE",
+    "ULTRA MOBILE"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://my.mintmobile.com/",
+  "category": "Telecom/Wireless",
+  "click_path": [
+    "Mint Mobile is prepaid: sign in at my.mintmobile.com or the Mint app -> My Plan -> Auto Renewal.",
+    "Toggle Auto-Renewal OFF so you are not charged for the next 3/6/12-month term.",
+    "To keep your number, contact Mint Care (chat or 1-800-683-7392) for your Account Number + PIN and port out."
+  ],
+  "dark_patterns": [
+    "Requires contacting support via chat/phone just to retrieve your port-out Account Number and Transfer PIN."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Prepaid accounts expire automatically when Auto-Renewal is disabled; submit data access requests via Mint Mobile Privacy Policy portal.",
+  "data_export_url": "https://www.mintmobile.com/privacy-policy/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Please provide my Mint Mobile account number and port-out PIN immediately so I can transfer my number, and confirm Auto-Renewal is disabled.",
+  "service_id": "s036",
+  "service_name": "Mint Mobile",
+  "service_slug": "mint-mobile",
+  "source_sha256": "02eb3526e1c5efb7c76168bd1a8299895d7819c592f6a81943b77fdc8b8f5c6e",
+  "source_url": "https://www.mintmobile.com/privacy-policy/",
+  "state_law_hooks": [
+    "FCC Number Portability Rules (47 CFR § 52.31)",
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)"
+  ],
+  "verified_date": "2026-12-07"
+}

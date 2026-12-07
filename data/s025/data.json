@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "NYTIMES",
+    "NYT*NYTIMES",
+    "NEW YORK TIMES"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://myaccount.nytimes.com/seg/subscription",
+  "category": "News/Media",
+  "click_path": [
+    "Sign in at myaccount.nytimes.com/seg/subscription.",
+    "Select Subscription Overview -> Cancel your subscription.",
+    "If online cancel button is unavailable for older/bundled plans, use Care Advocate live chat or call 866-273-3612.",
+    "Decline promotional retention rates and confirm cancellation email."
+  ],
+  "dark_patterns": [
+    "Deeply discounted retention offers ($4/month for 12 months) appear mid-flow to discourage cancellation.",
+    "Legacy home-delivery or bundled subscribers may be routed to live chat or phone."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Access and deletion requests are submitted via the NYT Privacy Request portal linked in their Privacy Policy; save Wordle/Cooking/Saved Articles lists manually before closing.",
+  "data_export_url": "https://help.nytimes.com/policies/10940941449492-The-New-York-Times-Company-Privacy-Policy",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline all promotional retention rates. Cancel my New York Times subscription immediately and send written confirmation as required under NY Gen. Bus. Law § 527-a and CA Bus. & Prof. Code § 17602.",
+  "service_id": "s025",
+  "service_name": "The New York Times",
+  "service_slug": "nytimes",
+  "source_sha256": "aa79d28501c2e1d5f85bb3dbb6edbc2026d7bee78237b10ecfc532b301ad7934",
+  "source_url": "https://help.nytimes.com/115003007668-Manage-Account/360003499613-Cancel-Your-Subscription",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

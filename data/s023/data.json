@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "LA FITNESS",
+    "LAFITNESS",
+    "FITNESS INTL"
+  ],
+  "cancel_method": "email_or_mail",
+  "cancel_url": "https://www.lafitness.com/Pages/MemberPortal/Cancellation.aspx",
+  "category": "Fitness/Gyms",
+  "click_path": [
+    "Sign in to your LA Fitness Member Portal and locate Account Information -> Cancellation.",
+    "Check if direct online cancellation is enabled for your state; otherwise download and print the Cancellation Form.",
+    "Deliver the signed form in person to an Operations Manager (get a receipt) OR send via certified mail to P.O. Box 54170, Irvine, CA 92619-4170."
+  ],
+  "dark_patterns": [
+    "Frequently requires printing a form and mailing via certified mail or delivering in person during manager hours outside online-cancel states.",
+    "Personal training agreements require separate cancellation notice from gym dues."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Submit data access or deletion inquiries via the LA Fitness Online Privacy Policy webform.",
+  "data_export_url": "https://www.lafitness.com/Pages/privacypolicy.aspx",
+  "difficulty": "hard",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "This serves as my formal cancellation notice for my LA Fitness membership (and any attached services). Confirm immediate cessation of future recurring drafts in writing per CA Bus. & Prof. Code § 17602.",
+  "service_id": "s023",
+  "service_name": "LA Fitness",
+  "service_slug": "la-fitness",
+  "source_sha256": "dfdc1be3a7722e9a708ffbe362636281e3024d770d037587ee8325d489d4e6db",
+  "source_url": "https://www.lafitness.com/Pages/ContactUs.aspx",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CA Health Studio Services Contract Law (Cal. Civ. Code § 1812.80)"
+  ],
+  "verified_date": "2026-12-07"
+}

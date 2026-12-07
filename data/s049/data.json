@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "PLAYSTATION",
+    "SONY PLAYSTATION",
+    "PSN"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.playstation.com/en-us/support/store/cancel-ps-store-subscription/",
+  "category": "Gaming",
+  "click_path": [
+    "Sign in at store.playstation.com (or on PS5: Settings -> Users and Accounts -> Account -> Payment and Subscriptions -> Subscriptions).",
+    "Select PlayStation Plus.",
+    "Click Cancel Subscription and confirm."
+  ],
+  "dark_patterns": [
+    "Warning modal notes loss of Monthly Games access when membership ends."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive",
+    "Console USB Save Backup"
+  ],
+  "data_export_notes": "Download cloud saves locally to PS4/PS5 console storage BEFORE PlayStation Plus expires; submit formal data access requests via Sony Privacy Policy.",
+  "data_export_url": "https://www.playstation.com/en-us/legal/privacy-policy/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Confirm cancellation of my PlayStation Plus auto-renewal effective at the end of my paid period under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s049",
+  "service_name": "PlayStation Plus",
+  "service_slug": "playstation-plus",
+  "source_sha256": "7f4ecf4ffba1d1fd5615e317c2e606509fb9fc5a8038d31727f255a4caf9628f",
+  "source_url": "https://www.playstation.com/en-us/support/store/cancel-ps-store-subscription/",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

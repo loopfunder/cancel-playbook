@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "APPLE.COM/BILL",
+    "APPLE MUSIC",
+    "ITUNES"
+  ],
+  "cancel_method": "app_store",
+  "cancel_url": "https://apps.apple.com/account/subscriptions",
+  "category": "Music/Audio",
+  "click_path": [
+    "Open apps.apple.com/account/subscriptions or iOS Settings -> Apple Account -> Subscriptions.",
+    "Select Apple Music from active subscriptions.",
+    "Tap Cancel Subscription (or Cancel Free Trial) and confirm."
+  ],
+  "dark_patterns": [
+    "Playlist library access is purged after an unsubscribed grace window unless backed up prior to expiration."
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "ZIP"
+  ],
+  "data_export_notes": "Sign in at privacy.apple.com -> Request a copy of your data and select Apple Media Services information to export play history and library playlists.",
+  "data_export_url": "https://privacy.apple.com/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Confirm cancellation of my Apple Music recurring subscription immediately with no renewal at cycle end.",
+  "service_id": "s008",
+  "service_name": "Apple Music",
+  "service_slug": "apple-music",
+  "source_sha256": "79a27d9bca773691f09be26bacb1ed649ed049ec2c083b695e8a741b7b8615dc",
+  "source_url": "https://support.apple.com/en-us/118428",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

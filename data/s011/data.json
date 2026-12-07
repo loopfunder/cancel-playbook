@@ -1,0 +1,37 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "TIDAL",
+    "TIDAL.COM",
+    "TIDAL HI-FI"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://account.tidal.com/",
+  "category": "Music/Audio",
+  "click_path": [
+    "Log in at account.tidal.com.",
+    "Click Subscription in the account dashboard.",
+    "Click Cancel my subscription and confirm on the final prompt."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Submit GDPR/CCPA data access requests through Tidal Support Account & Security Preferences before account deletion.",
+  "data_export_url": "https://support.tidal.com/hc/en-us/sections/360001664397-Account-Security-Preferences",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Confirm immediate cancellation of my Tidal recurring subscription with email verification per CA Bus. & Prof. Code § 17602.",
+  "service_id": "s011",
+  "service_name": "Tidal",
+  "service_slug": "tidal",
+  "source_sha256": "adbdf0abfa5f8087a64ebd6c1751f9cc8ce5a8369f16a08aa709ead64cb35882",
+  "source_url": "https://support.tidal.com/hc/en-us/sections/360001664397-Account-Security-Preferences",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

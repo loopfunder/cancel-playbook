@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "NETFLIX",
+    "NETFLIX.COM",
+    "NETFLIX INC"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.netflix.com/cancelplan",
+  "category": "Streaming/Video",
+  "click_path": [
+    "Sign in at netflix.com/cancelplan or open your Profile menu -> Account.",
+    "Click Cancel Membership under Membership & Billing.",
+    "Click Finish Cancellation to confirm immediate end-of-cycle stop."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "ZIP"
+  ],
+  "data_export_notes": "Direct self-serve Personal Information archive request from Account -> Security & Privacy -> Download your personal information (includes viewing activity and payment history).",
+  "data_export_url": "https://www.netflix.com/account/getmyinfo",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am canceling my Netflix membership effective at the end of the current billing period. Do not apply a pause or downgrade offer. Under California Bus. & Prof. Code § 17602 and New York Gen. Bus. Law § 527-a, confirm cancellation in writing immediately.",
+  "service_id": "s001",
+  "service_name": "Netflix",
+  "service_slug": "netflix",
+  "source_sha256": "cea4bf618261a822ab83f78a96fb04bf4c15b0276bfa2919b964fcf4cb8c8447",
+  "source_url": "https://help.netflix.com/en/node/407",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,42 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "DOORDASH*DASHPASS",
+    "DOORDASH",
+    "DD *DOORDASH"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.doordash.com/dashpass/",
+  "category": "Delivery/Retail",
+  "click_path": [
+    "Open DoorDash app or doordash.com and select Account -> Manage DashPass.",
+    "Click End Subscription / Cancel Membership.",
+    "Decline pause or partial-discount offers and tap Cancel DashPass to confirm."
+  ],
+  "dark_patterns": [
+    "Presents Pause DashPass and credit-offer interstitials prior to final confirm.",
+    "Partner-funded DashPass (Chase Sapphire, etc.) must be canceled through the card benefit portal or DoorDash settings."
+  ],
+  "data_export_formats": [
+    "ZIP",
+    "CSV",
+    "JSON"
+  ],
+  "data_export_notes": "Go to Account Settings -> Manage Account -> Request Archive in DoorDash to download past orders and personal account records.",
+  "data_export_url": "https://help.doordash.com/consumers/s/article/How-can-I-request-a-copy-of-my-personal-data",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline any pause or DoorDash credit offer. End my DashPass subscription immediately and confirm by email under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s045",
+  "service_name": "DoorDash DashPass",
+  "service_slug": "doordash-dashpass",
+  "source_sha256": "aed8fbafc85373199087648548f7ad9399ecf23552f7e938f22797db7d0ff16b",
+  "source_url": "https://help.doordash.com/consumers/s/article/How-to-cancel-your-DashPass-subscription",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

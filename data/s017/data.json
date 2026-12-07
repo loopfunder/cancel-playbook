@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "GRAMMARLY",
+    "GRAMMARLY.COM"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://account.grammarly.com/subscription",
+  "category": "SaaS/AI/Productivity",
+  "click_path": [
+    "Sign in at account.grammarly.com/subscription.",
+    "Scroll to the bottom and click Cancel Subscription.",
+    "Click Continue past the feature downgrade comparison.",
+    "Select a reason and click Yes, continue to confirm."
+  ],
+  "dark_patterns": [
+    "Places Cancel Subscription link in muted text at the very bottom of the Subscription page."
+  ],
+  "data_export_formats": [
+    "Plain Text",
+    "DOCX (Editor Download)",
+    "JSON"
+  ],
+  "data_export_notes": "Documents remain accessible in the Grammarly Editor after downgrading; personal data download requests are available under Account -> Privacy.",
+  "data_export_url": "https://www.grammarly.com/privacy-policy",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Cancel my Grammarly paid subscription and revert my account to the free tier with no further billing under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s017",
+  "service_name": "Grammarly",
+  "service_slug": "grammarly",
+  "source_sha256": "a3231ee3fca68a77b48ca0d65d556fb4fd4b125f10d3bd160d77277f97a02b1d",
+  "source_url": "https://support.grammarly.com/hc/en-us/articles/115000090031-Cancel-my-Grammarly-subscription",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

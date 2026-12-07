@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "APPLE.COM/BILL",
+    "ICLOUD",
+    "APPLE ICLOUD"
+  ],
+  "cancel_method": "app_store",
+  "cancel_url": "https://support.apple.com/en-us/108318",
+  "category": "Cloud Storage",
+  "click_path": [
+    "On iPhone/iPad: Settings -> [Your Name] -> iCloud -> Manage Account Storage -> Change Storage Plan -> Downgrade Options.",
+    "Select the 5 GB Free plan and tap Done (or on Mac: System Settings -> Apple Account -> iCloud -> Manage).",
+    "Back up Photos and iCloud Drive files before the 30-day over-quota grace period ends."
+  ],
+  "dark_patterns": [
+    "Cannot be downgraded via standard icloud.com web UI on non-Apple devices without using an Apple device or Windows iCloud app."
+  ],
+  "data_export_formats": [
+    "Original Photos/Files",
+    "CSV",
+    "ZIP"
+  ],
+  "data_export_notes": "Use privacy.apple.com -> Request a copy of your data (or transfer Photos to Google Photos) before reducing iCloud+ storage.",
+  "data_export_url": "https://privacy.apple.com/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Confirm downgrade of my iCloud+ storage subscription to the free 5 GB tier at the end of the current billing cycle.",
+  "service_id": "s039",
+  "service_name": "iCloud+",
+  "service_slug": "icloud-plus",
+  "source_sha256": "8d89e8a48de7c03451e4d5682964a036f899a853deabaa88b83f20d6d63e1f42",
+  "source_url": "https://support.apple.com/en-us/108318",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

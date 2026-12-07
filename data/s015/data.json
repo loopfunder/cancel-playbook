@@ -1,0 +1,43 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "NOTION LABS",
+    "NOTION.SO",
+    "NOTION"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.notion.so/my-account",
+  "category": "SaaS/AI/Productivity",
+  "click_path": [
+    "Open Notion on desktop or web and select the workspace you pay for.",
+    "Go to Settings -> Billing (or Upgrade / Manage plan).",
+    "Click Change plan and choose Downgrade to Free.",
+    "Confirm downgrade per workspace (Notion bills each workspace separately)."
+  ],
+  "dark_patterns": [
+    "Billing is scoped per workspace, so users with multiple workspaces can miss active subscriptions."
+  ],
+  "data_export_formats": [
+    "Markdown & CSV",
+    "HTML",
+    "PDF",
+    "ZIP"
+  ],
+  "data_export_notes": "Go to Settings -> Workspace Settings -> Export all workspace content as Markdown & CSV (recommended for clean re-import) or HTML.",
+  "data_export_url": "https://www.notion.com/help/export-your-content",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Downgrade this Notion workspace to the Free plan and disable all recurring seat and add-on charges immediately.",
+  "service_id": "s015",
+  "service_name": "Notion",
+  "service_slug": "notion",
+  "source_sha256": "7b65e6d0bc67735d911d5c5513fecc3ad3178cb226c6e3fb95ef44ad5e14f21e",
+  "source_url": "https://www.notion.com/help/upgrade-or-downgrade-your-plan",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

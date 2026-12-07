@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "ORANGETHEORY",
+    "OTF",
+    "ORANGETHEORY FIT"
+  ],
+  "cancel_method": "email_or_mail",
+  "cancel_url": "https://www.orangetheory.com/en-us/cancellation-information",
+  "category": "Fitness/Gyms",
+  "click_path": [
+    "Open orangetheory.com/en-us/cancellation-information and complete the online cancellation intake form for your home studio.",
+    "Alternatively submit written 30-day cancellation notice directly to your home studio by email or in person.",
+    "Expect one final billing cycle during the 30-day written notice period per studio membership agreement."
+  ],
+  "dark_patterns": [
+    "30-day advance written notice requirement triggers one more billing draft after notice is submitted.",
+    "Studio-specific franchise forms historically required in-studio signatures before online intake."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Heart-rate and workout summary histories live in the OTF app; request complete personal data export via the Orangetheory Privacy Policy portal.",
+  "data_export_url": "https://www.orangetheory.com/en-us/privacy-policy",
+  "difficulty": "hard",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am submitting written notice to cancel my Orangetheory Fitness membership. Decline any freeze fee or class-pack downgrade and confirm my exact final billing date in writing pursuant to CA Bus. & Prof. Code § 17602.",
+  "service_id": "s022",
+  "service_name": "Orangetheory Fitness",
+  "service_slug": "orangetheory-fitness",
+  "source_sha256": "49c47b6decbc203f3e5afba8ee4703a3a94f5ec499ae6f758f6174132b7d3cbc",
+  "source_url": "https://www.orangetheory.com/en-us/cancellation-information",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "State Health Club Contract Laws"
+  ],
+  "verified_date": "2026-12-07"
+}

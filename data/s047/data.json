@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "INSTACART",
+    "INSTACART+",
+    "IC* INSTACART"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.instacart.com/help/section/360007912471",
+  "category": "Delivery/Retail",
+  "click_path": [
+    "Sign in at instacart.com and open Account Menu -> Your Instacart+ Membership.",
+    "Click Cancel Membership.",
+    "Step past the exit survey and click Confirm Cancellation."
+  ],
+  "dark_patterns": [
+    "Survey step and benefit-loss reminder before final cancellation button."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Submit personal data download or deletion requests through the Instacart Privacy Center.",
+  "data_export_url": "https://www.instacart.com/help/section/360007912731",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Cancel my Instacart+ membership immediately so no future automatic renewal occurs, and confirm via email under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s047",
+  "service_name": "Instacart+",
+  "service_slug": "instacart-plus",
+  "source_sha256": "1fd7853d8a992a1dc8ec4fd55ab985b221a11c9502adc2e1ebb615f957c227bb",
+  "source_url": "https://www.instacart.com/help/section/360007912471",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

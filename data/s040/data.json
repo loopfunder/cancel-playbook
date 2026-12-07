@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "BOX.COM",
+    "BOX INC",
+    "BOX.NET"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://account.box.com/account",
+  "category": "Cloud Storage",
+  "click_path": [
+    "Sign in at account.box.com/account and click Account Settings.",
+    "Scroll to Account Details (or Admin Console -> Billing for Business accounts).",
+    "Click Cancel Account (note: Individual plans may permanently delete account vs downgrading unless specified) or contact cancel@box.com."
+  ],
+  "dark_patterns": [
+    "Canceling an individual Box account can close/delete the account rather than simply downgrading to a free tier — export everything first."
+  ],
+  "data_export_formats": [
+    "Original Files",
+    "ZIP"
+  ],
+  "data_export_notes": "Download top-level folders directly as ZIP archives from the Box web app or sync locally via Box Drive before submitting account cancellation.",
+  "data_export_url": "https://support.box.com/hc/en-us/articles/360043697254-Downloading-Files-and-Folders-from-Box",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I have backed up all workspace files. Cancel my Box subscription immediately so no renewal occurs under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s040",
+  "service_name": "Box",
+  "service_slug": "box",
+  "source_sha256": "3e28eeccdd814ed4a84d119eadc2911f7bf375d723a5226e7a4184f9decfd902",
+  "source_url": "https://support.box.com/hc/en-us/articles/360044196553-Canceling-Your-Box-Account",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

@@ -1,0 +1,37 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "YNAB",
+    "YOU NEED A BUDGET"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://app.ynab.com/settings",
+  "category": "Personal Finance",
+  "click_path": [
+    "Log in to the YNAB web app at app.ynab.com/settings.",
+    "Click your plan name at the top of the left sidebar -> Account Settings.",
+    "Click Cancel Subscription and confirm (or cancel via Apple/Google Play if billed in-app)."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "CSV",
+    "ZIP"
+  ],
+  "data_export_notes": "Export your complete Plan and Transaction Register as CSV files via Plan Name -> Export Plan in the YNAB web app before cancellation takes effect.",
+  "data_export_url": "https://support.ynab.com/en_us/how-to-export-plan-data-Sy_CouWA9",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Confirm cancellation of my YNAB subscription without further auto-renewal after exporting my budget CSV files.",
+  "service_id": "s055",
+  "service_name": "YNAB",
+  "service_slug": "ynab",
+  "source_sha256": "9321b1b41dd9e57c3ea9ba3fc5ce7500d57cc2e13758f417fb771ef75c46847d",
+  "source_url": "https://support.ynab.com/en_us/how-to-manage-your-subscription-BJXBVDb0q",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

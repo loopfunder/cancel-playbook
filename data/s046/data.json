@@ -1,0 +1,43 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "UBER *ONE",
+    "UBER ONE",
+    "UBER*"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.uber.com/us/en/u/uber-one/",
+  "category": "Delivery/Retail",
+  "click_path": [
+    "Open the Uber or Uber Eats app -> Account -> Uber One -> Manage Membership.",
+    "Tap End Membership at least 48 hours before your renewal timestamp.",
+    "Decline discounted retention credits and tap Leave Uber One to finalize."
+  ],
+  "dark_patterns": [
+    "Requires canceling at least 48 hours prior to renewal date to avoid next-cycle billing.",
+    "Multi-screen discount/pause loop with misleading savings-lost counters."
+  ],
+  "data_export_formats": [
+    "CSV",
+    "JSON",
+    "ZIP"
+  ],
+  "data_export_notes": "Uber provides a self-serve Download Your Data archive inside Account -> Privacy -> Explore your data containing all trip and Eats receipts.",
+  "data_export_url": "https://privacy.uber.com/",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline any promotional Uber Cash or partial refund discount. Terminate my Uber One membership immediately and issue written confirmation per CA Bus. & Prof. Code § 17602.",
+  "service_id": "s046",
+  "service_name": "Uber One",
+  "service_slug": "uber-one",
+  "source_sha256": "032a108de128fc2f34fb1c7abb8497a10d86ba115426ca2fefafff4667b659ca",
+  "source_url": "https://help.uber.com/en/ubereats/restaurants/article/how-do-i-cancel-my-uber-one-membership?nodeId=32e7f8ac-07a3-462d-9784-aa6e46b3b6ab",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "FTC Enforcement Focus on 48-Hour Cutoff & Obstruction",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

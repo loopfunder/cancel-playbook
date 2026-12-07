@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "COMCAST",
+    "XFINITY",
+    "COMCAST CABLE"
+  ],
+  "cancel_method": "chat",
+  "cancel_url": "https://www.xfinity.com/cancel",
+  "category": "Telecom/Wireless",
+  "click_path": [
+    "Visit xfinity.com/cancel while signed in (or call 1-800-934-6489 / visit an Xfinity Store).",
+    "Complete the cancellation chat/callback workflow and specify your disconnect date.",
+    "Return rented Xfinity gateways/TV boxes to an Xfinity Store or UPS drop-off and KEEP the equipment return receipt forever."
+  ],
+  "dark_patterns": [
+    "Requires callback/chat retention flow or in-store visit instead of an instant one-click cancel.",
+    "Early termination fees apply on term-contract promos; unreturned modems incur monthly rental or replacement charges."
+  ],
+  "data_export_formats": [
+    "PDF (Statements)",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Download past Xfinity billing statements before closing; submit data access/deletion requests via Xfinity Support Privacy.",
+  "data_export_url": "https://www.xfinity.com/support/privacy",
+  "difficulty": "phone_or_chat",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am disconnecting my Xfinity service on my requested date and decline all bundle, mobile, or promotional retention offers. Provide a disconnect confirmation number and prepaid return instructions for any leased equipment.",
+  "service_id": "s034",
+  "service_name": "Xfinity",
+  "service_slug": "xfinity",
+  "source_sha256": "03f3c0007150d6c328ce18be17ca6689ef0fdcf0d3c65804067f0a2caf0ba330",
+  "source_url": "https://www.xfinity.com/cancel",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

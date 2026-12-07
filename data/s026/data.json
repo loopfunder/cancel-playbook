@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "WSJ",
+    "WALL ST JOURNAL",
+    "DOW JONES"
+  ],
+  "cancel_method": "phone",
+  "cancel_url": "https://customercenter.wsj.com/view/ct/cancel.html",
+  "category": "News/Media",
+  "click_path": [
+    "Sign in at customercenter.wsj.com and open Manage Subscriptions.",
+    "Check whether online self-serve cancellation is active for your billing state; otherwise call 1-800-568-7625.",
+    "Firmly refuse discounted rate offers and record your cancellation confirmation number."
+  ],
+  "dark_patterns": [
+    "Non-ARL state subscribers are frequently forced to call 1-800-JOURNAL rather than clicking Cancel online.",
+    "Aggressive retention scripts offer substantial temporary discounts before confirming termination."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Submit personal data access or deletion requests through the Dow Jones Privacy Notice portal.",
+  "data_export_url": "https://www.dowjones.com/privacy-notice/",
+  "difficulty": "hard",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am canceling my Wall Street Journal subscription immediately. I decline all discounted renewal rates and require immediate written confirmation under CA Bus. & Prof. Code § 17602 and NY Gen. Bus. Law § 527-a.",
+  "service_id": "s026",
+  "service_name": "The Wall Street Journal",
+  "service_slug": "wsj",
+  "source_sha256": "0cb71e83705bf3bcc0973518df99832d714eccf8718cfc101fc16c612545381e",
+  "source_url": "https://customercenter.wsj.com/view/ct/cancel.html",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

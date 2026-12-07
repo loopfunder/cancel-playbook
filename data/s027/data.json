@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "WASHPOST",
+    "WASHINGTON POST",
+    "WAPO"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://helpcenter.washingtonpost.com/hc/en-us/articles/360000177571-How-to-cancel-your-digital-only-subscription",
+  "category": "News/Media",
+  "click_path": [
+    "Log in to your Washington Post account and open My Post -> Manage Subscription.",
+    "Click Cancel Subscription and step past retention discount offers.",
+    "Verify confirmation email for the final end-of-cycle date."
+  ],
+  "dark_patterns": [
+    "Multi-step promotional rate retention prompts before the final Confirm Cancellation button."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Use the Washington Post data sharing opt-out and privacy request portal to request or delete personal records.",
+  "data_export_url": "https://store.washingtonpost.com/pages/data-sharing-opt-out",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline any promotional subscription pricing. Cancel my Washington Post digital subscription at the end of the current cycle and confirm in writing under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s027",
+  "service_name": "The Washington Post",
+  "service_slug": "washington-post",
+  "source_sha256": "9e9bfca8e2636bfe25a1e735f5ef52eb27478b99245f6edaa159d0d57e3423bc",
+  "source_url": "https://store.washingtonpost.com/pages/data-sharing-opt-out",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

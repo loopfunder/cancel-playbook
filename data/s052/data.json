@@ -1,0 +1,38 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "DISCORD",
+    "DISCORD*NITRO",
+    "DISCORD INC"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://discord.com/app",
+  "category": "Gaming",
+  "click_path": [
+    "Open Discord in browser or desktop app and click User Settings (gear icon).",
+    "Select Subscriptions in the left sidebar.",
+    "Click Cancel next to Nitro / Server Boosts and confirm."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "JSON",
+    "ZIP"
+  ],
+  "data_export_notes": "Open User Settings -> Privacy & Safety -> Request all of my data to export messages, server list, and billing receipts as a ZIP package.",
+  "data_export_url": "https://discord.com/privacy",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Cancel my Discord Nitro and any Server Boost recurring subscriptions immediately without auto-renewal.",
+  "service_id": "s052",
+  "service_name": "Discord Nitro",
+  "service_slug": "discord-nitro",
+  "source_sha256": "34b5092e7e614ac19f41ba52729c8cf3f6ccfd1610823e1dde2ce1db982011ab",
+  "source_url": "https://discord.com/privacy",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

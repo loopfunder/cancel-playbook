@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "THE ECONOMIST",
+    "ECONOMIST.COM",
+    "ECONOMIST NEWS"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://myaccount.economist.com/",
+  "category": "News/Media",
+  "click_path": [
+    "Log in at myaccount.economist.com.",
+    "Open My Subscription -> Manage Subscription.",
+    "Select Cancel Subscription (or contact Live Chat if your legacy print plan requires agent assist).",
+    "Decline retention offers and retain confirmation email."
+  ],
+  "dark_patterns": [
+    "Offers introductory-rate retention discounts and requires navigating through multiple account screens."
+  ],
+  "data_export_formats": [
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "GDPR and CCPA data access requests are handled via The Economist Group Privacy Policy portal.",
+  "data_export_url": "https://www.economistgroup.com/privacy-policy",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I decline all promotional offers and request immediate termination of auto-renewal for my Economist subscription, with written confirmation under CA Bus. & Prof. Code § 17602 and NY Gen. Bus. Law § 527-a.",
+  "service_id": "s028",
+  "service_name": "The Economist",
+  "service_slug": "economist",
+  "source_sha256": "d7ba28fd9f401a87dd13be3674989bf58e896e6cfc8ac16d12ee25a4cd6a4251",
+  "source_url": "https://www.economistgroup.com/privacy-policy",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "UK/EU GDPR & CCPA Access Rights"
+  ],
+  "verified_date": "2026-12-07"
+}

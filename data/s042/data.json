@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "BACKBLAZE",
+    "BACKBLAZE.COM"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://secure.backblaze.com/user_signin.htm",
+  "category": "Cloud Storage",
+  "click_path": [
+    "Sign in at secure.backblaze.com and download/restore any needed files FIRST.",
+    "Go to Preferences and click Delete Backup (triggers irreversible deletion of that backup after email verification code).",
+    "Return to Overview and delete any remaining Unused Licenses so auto-renewal stops."
+  ],
+  "dark_patterns": [
+    "Stopping auto-renewal requires deleting active backups and removing unused licenses rather than a simple Turn off auto-renew toggle."
+  ],
+  "data_export_formats": [
+    "Original Files",
+    "ZIP",
+    "USB Hard Drive Restore"
+  ],
+  "data_export_notes": "Download up to 500 GB ZIP restores from View/Restore Files (or order a refundable USB drive restore) BEFORE clicking Delete Backup.",
+  "data_export_url": "https://www.backblaze.com/blog/how-to-restore-a-single-file/",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Confirm deletion of my Backblaze backup license and disable all future recurring billing under CA Bus. & Prof. Code § 17602.",
+  "service_id": "s042",
+  "service_name": "Backblaze",
+  "service_slug": "backblaze",
+  "source_sha256": "813fd02fa667031ae48269c2770907b04dde4c9d84d7c99b006dc0ff75bf0bfd",
+  "source_url": "https://www.backblaze.com/company/privacy",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

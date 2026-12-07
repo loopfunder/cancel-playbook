@@ -1,0 +1,40 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "T-MOBILE",
+    "TMOBILE",
+    "T MOBILE"
+  ],
+  "cancel_method": "phone",
+  "cancel_url": "https://www.t-mobile.com/support/account/cancel-service",
+  "category": "Telecom/Wireless",
+  "click_path": [
+    "To retain your phone number, retrieve your Account Number + Number Transfer PIN and port out via your new carrier.",
+    "To cancel without porting, call 1-800-937-8997 (or 611) and ask the specialist to cancel the line.",
+    "For Home Internet, return the gateway device within the return window to avoid non-return equipment fees."
+  ],
+  "dark_patterns": [
+    "No self-serve web cancel button; requires calling 611/1-800-937-8997 or porting out.",
+    "Unreturned Home Internet gateways incur hefty hardware non-return charges."
+  ],
+  "data_export_formats": [
+    "PDF (Bills)",
+    "Privacy Request Archive"
+  ],
+  "data_export_notes": "Download billing PDFs in T-Life / My T-Mobile before disconnect, and submit Personal Data Request forms at t-mobile.com/privacy-center/personal-data-request.",
+  "data_export_url": "https://www.t-mobile.com/privacy-center/personal-data-request",
+  "difficulty": "phone_or_chat",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am canceling my T-Mobile service and decline all retention credits. Please note the effective cancel date, issue a return shipping label for any leased hardware, and provide confirmation.",
+  "service_id": "s033",
+  "service_name": "T-Mobile",
+  "service_slug": "t-mobile",
+  "source_sha256": "fcf2e3785d4898afe96429b3df0f8966ec254e8fb01c44229bee8f892761fed0",
+  "source_url": "https://www.t-mobile.com/support/account/cancel-service",
+  "state_law_hooks": [
+    "FCC Number Portability Rules (47 CFR § 52.31)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-07"
+}

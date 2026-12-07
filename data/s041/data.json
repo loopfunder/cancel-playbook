@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "PROTON",
+    "PROTON AG",
+    "PROTONMAIL"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://account.proton.me/u/0/drive/dashboard",
+  "category": "Cloud Storage",
+  "click_path": [
+    "Sign in at account.proton.me and open Settings -> All settings -> Dashboard (or Subscription).",
+    "Scroll to Cancel subscription / Downgrade to Proton Free.",
+    "Note: Ensure Drive/Mail usage fits within free storage quotas before confirming downgrade."
+  ],
+  "dark_patterns": [],
+  "data_export_formats": [
+    "Original Files",
+    "ZIP",
+    "EML/MBOX (Mail)"
+  ],
+  "data_export_notes": "Download folders directly as ZIP from drive.proton.me or use the Proton Drive desktop sync app; use Proton Export Tool for Mail.",
+  "data_export_url": "https://proton.me/support/proton-drive-mobile-upload-download",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Downgrade my Proton subscription to the free plan at the end of my current billing period without automatic renewal.",
+  "service_id": "s041",
+  "service_name": "Proton Drive",
+  "service_slug": "proton-drive",
+  "source_sha256": "b104cf14cfc9030e7e09a1b468fe83e75076874fb5d2ef02b5bee9c5fc668bda",
+  "source_url": "https://proton.me/support/manage-subscription",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "Swiss FADP & EU GDPR Data Portability"
+  ],
+  "verified_date": "2026-12-07"
+}

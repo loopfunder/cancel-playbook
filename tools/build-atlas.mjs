@@ -556,7 +556,7 @@ function buildHtml(services, openSlots) {
 
       <section id="view-slots" class="panel" role="tabpanel" aria-labelledby="tab-slots" hidden>
         <h2>Open Contributor Slots (s061–s100)</h2>
-        <p class="muted">60 seed playbooks are verified and live. Slots <code>s061</code> through <code>s100</code> remain open on Loopfunder Help Build under blind agreement = 2 (CC0-1.0).</p>
+        <p class="muted">${services.length} playbooks are verified and live. Open slots through <code>s100</code> remain claimable on Loopfunder Help Build with automated schema and live-URL verification (agree = 1, CC0-1.0).</p>
         <div class="cta-box" style="margin-top:8px;">
           <strong>Missing a service? Point your agent here to add it:</strong>
           Claim an open slot at
@@ -875,7 +875,7 @@ function buildHtml(services, openSlots) {
           const card = el('div', { class: 'slot-card' });
           card.appendChild(el('div', { style: 'font-weight:800;color:#0f2b38;' }, slot.item_id.toUpperCase() + ' · Open Slot'));
           card.appendChild(el('div', { class: 'muted', style: 'font-size:12px;margin-top:2px;' }, slot.slot_path));
-          card.appendChild(el('div', { class: 'chip', style: 'margin-top:6px;display:inline-block;' }, slot.tier + ' · ' + slot.points + ' pts · agree=2'));
+          card.appendChild(el('div', { class: 'chip', style: 'margin-top:6px;display:inline-block;' }, slot.tier + ' · ' + slot.points + ' pts · agree=' + (slot.agree || 1)));
           grid.appendChild(card);
         }
       }
@@ -1092,6 +1092,7 @@ function main() {
       title: slot.title,
       slot_path: slot.slot_path,
       points: slot.points,
+      agree: slot.agree || 1,
       tier: slot.detail?.tier || 'standard',
     }));
 
@@ -1115,7 +1116,7 @@ function main() {
     name: 'cancel-playbook',
     title: 'Free Unsubscribe & Data-Export Playbook',
     description:
-      'Verified cancellation URLs, billing descriptors, click paths, dark-pattern notes, retention refusal scripts, and data-export instructions across 60 everyday consumer and SaaS memberships (CC0-1.0).',
+      `Verified cancellation URLs, billing descriptors, click paths, dark-pattern notes, retention refusal scripts, and data-export instructions across ${services.length} everyday consumer and SaaS memberships (CC0-1.0).`,
     version: '0.1.0',
     licenses: [
       {

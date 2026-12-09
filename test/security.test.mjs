@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { VENDOR_OR_MODEL_RE } from '../tools/remix/lib.mjs';
+import { assertCleanMaker, VENDOR_OR_MODEL_RE } from '../tools/remix/lib.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 
@@ -34,12 +34,16 @@ test('no public docs, catalog metadata, credits, or records contain AI/vendor/mo
   }
 });
 
-test('desk/credits.json attributes records cleanly to ~atlas-curator', () => {
+test('desk/credits.json attributes seed records cleanly to ~atlas-curator and validates all makers', () => {
   const doc = JSON.parse(readFileSync(join(ROOT, 'desk/credits.json'), 'utf8'));
   const entries = Object.entries(doc.items || {});
-  assert.equal(entries.length, 60);
+  assert.ok(entries.length >= 60, `expected >= 60 credited records, got ${entries.length}`);
+  for (let i = 1; i <= 60; i += 1) {
+    const id = `s${String(i).padStart(3, '0')}`;
+    assert.equal(doc.items[id]?.maker, '~atlas-curator', `unexpected seed maker for ${id}`);
+  }
   for (const [id, credit] of entries) {
-    assert.equal(credit.maker, '~atlas-curator', `unexpected maker for ${id}`);
+    assertCleanMaker(credit.maker, { verifiedDeskMaker: true, context: id });
   }
 });
 

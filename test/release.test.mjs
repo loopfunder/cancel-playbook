@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,27 +9,44 @@ import { buildRelease, readZipEntries } from '../tools/remix/build-release.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 
-test('buildDataCatalog generates loopfunder-data-catalog-v1 with 60 records, ndjson, csv, and clean credits', () => {
+function makePremergeCreditsPath(tmpDir) {
+  const creditsDoc = JSON.parse(readFileSync(join(ROOT, 'desk/credits.json'), 'utf8'));
+  const dirs = readdirSync(join(ROOT, 'data'))
+    .filter((d) => /^s\d{3}$/.test(d) && existsSync(join(ROOT, 'data', d, 'data.json')))
+    .sort();
+  for (const id of dirs) {
+    if (!creditsDoc.items[id]) {
+      creditsDoc.items[id] = { maker: '~premerge-tester', makers: ['~premerge-tester'] };
+    }
+  }
+  const out = join(tmpDir, 'credits.json');
+  writeFileSync(out, JSON.stringify(creditsDoc, null, 2));
+  return { creditsPath: out, recordCount: dirs.length };
+}
+
+test('buildDataCatalog generates loopfunder-data-catalog-v1 for all records including pre-merge additions', () => {
   const outSite = join(tmpdir(), `cp-catalog-test-${Date.now()}`);
   mkdirSync(outSite, { recursive: true });
   try {
+    const { creditsPath, recordCount } = makePremergeCreditsPath(outSite);
+    assert.ok(recordCount >= 60);
     const catalog = buildDataCatalog({
       root: ROOT,
       siteDir: outSite,
       commit: 'a'.repeat(40),
       baseUrl: 'https://loopfunder.github.io/cancel-playbook/',
-      creditsPath: join(ROOT, 'desk/credits.json'),
+      creditsPath,
     });
     assert.equal(catalog.schema, 'loopfunder-data-catalog-v1');
-    assert.equal(catalog.counts.records, 60);
+    assert.equal(catalog.counts.records, recordCount);
     assert.equal(catalog.counts.slots, 100);
-    assert.equal(catalog.records.length, 60);
+    assert.equal(catalog.records.length, recordCount);
     assert.equal(catalog.records[0].maker, '~atlas-curator');
     assert.deepEqual(catalog.records[0].makers, ['~atlas-curator']);
     assert.ok(existsSync(join(outSite, 'data.ndjson')));
     assert.ok(existsSync(join(outSite, 'data.csv')));
     const ndLines = readFileSync(join(outSite, 'data.ndjson'), 'utf8').trim().split('\n');
-    assert.equal(ndLines.length, 60);
+    assert.equal(ndLines.length, recordCount);
   } finally {
     rmSync(outSite, { recursive: true, force: true });
   }
@@ -40,11 +57,12 @@ test('buildRelease produces deterministic zip bundle with catalog.json, bulk exp
   const outDir = join(tmpdir(), `cp-release-test-${Date.now()}`);
   mkdirSync(outDir, { recursive: true });
   try {
+    const { creditsPath } = makePremergeCreditsPath(outDir);
     const res = await buildRelease({
       root: ROOT,
       outDir,
       commit: 'b'.repeat(40),
-      creditsPath: join(ROOT, 'desk/credits.json'),
+      creditsPath,
     });
     assert.ok(existsSync(res.zipPath), 'release zip missing');
     const names = new Set(readZipEntries(readFileSync(res.zipPath)).map((e) => e.name));

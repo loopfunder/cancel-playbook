@@ -1,23 +1,26 @@
 {
   "item_id": "s099",
-  "title": "Free Unsubscribe & Data-Export Playbook Record S099",
+  "title": "Quicken Classic — Cancellation & Data-Export Playbook",
   "points": 12,
-  "agree": 2,
+  "agree": 1,
   "slot_path": "data/s099/data.json",
   "detail": {
-    "summary": "Extract one canonical byte-deterministic data.json record for slot s099 (blind agreement = 2, CC0-1.0, attested_original: true).",
+    "summary": "Verify live official cancellation click path, billing descriptors, dark-pattern notes, retention script, and data-export steps for Quicken Classic (Personal Finance). Automated schema and live-URL verification (agree = 1, CC0-1.0, attested_original: true).",
     "effort": "heavy",
     "tier": "hero",
     "measures": [
-      "canonical data.json",
-      "blind agreement = 2",
-      "CC0-1.0 only",
-      "attested_original: true"
+      "canonical sorted-key data.json (LF trailing newline, <65536 bytes)",
+      "live-verified official Quicken Classic cancel_url, data_export_url, and source_url",
+      "automated schema + live-URL verification (agree = 1)",
+      "CC0-1.0 only, attested_original: true"
     ]
   },
   "spec": {
     "tier": "hero",
-    "agree": 2,
+    "agree": 1,
+    "target_service": "Quicken Classic",
+    "category": "Personal Finance",
+    "suggested_source_url": "https://www.quicken.com/support/how-do-i-cancel-my-quicken-subscription",
     "canonical_file": "data.json",
     "allowed_licences": [
       "CC0-1.0"

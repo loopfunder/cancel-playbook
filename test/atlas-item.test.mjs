@@ -5,13 +5,15 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { verifySubmission } from '../tools/desk-check/data-file.mjs';
 
+import { VENDOR_OR_MODEL_RE } from '../tools/remix/lib.mjs';
+
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 
-test('all 60 seed data/sNNN/data.json files pass verifySubmission and cover 10 categories', () => {
+test('all populated data/sNNN/data.json files pass verifySubmission and cover all 10 categories', () => {
   const dirs = readdirSync(join(ROOT, 'data'))
     .filter((d) => /^s\d{3}$/.test(d))
     .sort();
-  assert.equal(dirs.length, 60, 'expected 60 populated seed directories s001..s060');
+  assert.ok(dirs.length >= 60, `expected at least 60 populated directories, got ${dirs.length}`);
 
   const categories = new Set();
   for (const id of dirs) {
@@ -24,6 +26,36 @@ test('all 60 seed data/sNNN/data.json files pass verifySubmission and cover 10 c
     categories.add(doc.category);
   }
   assert.equal(categories.size, 10, 'expected all 10 subscription categories covered');
+});
+
+test('all open slots s061..s100 name concrete consumer services with agree: 1 and zero forbidden terms', () => {
+  const project = JSON.parse(readFileSync(join(ROOT, 'desk/project.json'), 'utf8'));
+  assert.equal(project.slots[0].agree, 1);
+
+  const seedNames = new Set(
+    readdirSync(join(ROOT, 'data'))
+      .filter((d) => /^s0(?:[0-5]\d|60)$/.test(d))
+      .map((d) => JSON.parse(readFileSync(join(ROOT, 'data', d, 'data.json'), 'utf8')).service_name.toLowerCase()),
+  );
+  const seenOpen = new Set();
+
+  for (let n = 61; n <= 100; n += 1) {
+    const id = `s${String(n).padStart(3, '0')}`;
+    const raw = readFileSync(join(ROOT, 'desk/items', `${id}.json`), 'utf8');
+    assert.equal(VENDOR_OR_MODEL_RE.test(raw), false, `disallowed vendor/model string in desk/items/${id}.json`);
+    const item = JSON.parse(raw);
+    assert.equal(item.item_id, id);
+    assert.equal(item.agree, 1, `${id} top-level agree must be 1`);
+    assert.equal(item.spec?.agree, 1, `${id} spec.agree must be 1`);
+    assert.equal(typeof item.spec?.target_service, 'string', `${id} missing spec.target_service`);
+    assert.ok(item.spec.target_service.trim().length >= 2, `${id} empty spec.target_service`);
+    assert.ok(!/Record S\d{3}/i.test(item.title), `${id} still has generic title: ${item.title}`);
+    assert.ok(item.title.includes(item.spec.target_service), `${id} title must include target_service`);
+    const key = item.spec.target_service.toLowerCase();
+    assert.equal(seedNames.has(key), false, `${id} duplicates seeded service ${item.spec.target_service}`);
+    assert.equal(seenOpen.has(key), false, `${id} duplicates open slot service ${item.spec.target_service}`);
+    seenOpen.add(key);
+  }
 });
 
 test('fixtures/valid/data.json passes and fixtures/invalid/data.json fails', () => {

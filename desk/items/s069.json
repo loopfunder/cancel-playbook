@@ -1,23 +1,26 @@
 {
   "item_id": "s069",
-  "title": "Free Unsubscribe & Data-Export Playbook Record S069",
+  "title": "SoundCloud Go+ — Cancellation & Data-Export Playbook",
   "points": 6,
-  "agree": 2,
+  "agree": 1,
   "slot_path": "data/s069/data.json",
   "detail": {
-    "summary": "Extract one canonical byte-deterministic data.json record for slot s069 (blind agreement = 2, CC0-1.0, attested_original: true).",
+    "summary": "Verify live official cancellation click path, billing descriptors, dark-pattern notes, retention script, and data-export steps for SoundCloud Go+ (Music/Audio). Automated schema and live-URL verification (agree = 1, CC0-1.0, attested_original: true).",
     "effort": "standard",
     "tier": "standard",
     "measures": [
-      "canonical data.json",
-      "blind agreement = 2",
-      "CC0-1.0 only",
-      "attested_original: true"
+      "canonical sorted-key data.json (LF trailing newline, <65536 bytes)",
+      "live-verified official SoundCloud Go+ cancel_url, data_export_url, and source_url",
+      "automated schema + live-URL verification (agree = 1)",
+      "CC0-1.0 only, attested_original: true"
     ]
   },
   "spec": {
     "tier": "standard",
-    "agree": 2,
+    "agree": 1,
+    "target_service": "SoundCloud Go+",
+    "category": "Music/Audio",
+    "suggested_source_url": "https://help.soundcloud.com/hc/en-us/articles/115003448787-Canceling-your-subscription",
     "canonical_file": "data.json",
     "allowed_licences": [
       "CC0-1.0"

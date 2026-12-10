@@ -1,0 +1,42 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "TODOIST",
+    "DOIST"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://app.todoist.com/app/settings/subscription",
+  "category": "SaaS/AI/Productivity",
+  "click_path": [
+    "Sign in at todoist.com in a web browser (the Cancel plan option is not shown in the iOS or Android apps).",
+    "Click your avatar, choose Settings, then open the Subscription tab.",
+    "Click Cancel plan, pick a cancellation reason, then click Cancel subscription to confirm; yearly plans within 30 days of purchase or renewal can choose an immediate cancel with refund.",
+    "If you subscribed through the App Store, cancel instead in iPhone Settings -> your name -> Subscriptions -> Todoist -> Cancel Subscription; for Google Play, remove the recurring Todoist subscription in Google Play subscriptions."
+  ],
+  "dark_patterns": [
+    "Cancel plan is hidden in the iOS and Android apps, so card subscribers must switch to the web app to cancel.",
+    "Web, App Store and Google Play subscriptions are billed separately, so subscribing on a second platform can double-bill until the first one is canceled."
+  ],
+  "data_export_formats": [
+    "CSV",
+    "ZIP",
+    "JSON"
+  ],
+  "data_export_notes": "Any plan: open a project, click the three-dots menu -> Import & export -> Export to CSV (completed tasks are not included). Paid plans: Settings -> Backups keeps up to 21 automatic ZIP backups with one CSV per active project, plus a Create backup button; backups made before a downgrade stay downloadable on web or desktop. For a full account archive (JSON), contact Todoist support and request a copy of your personal data.",
+  "data_export_url": "https://www.todoist.com/help/account-and-billing/security/download-or-restore-backups-in-todoist-ywaJeQbN",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "I am canceling my Todoist Pro subscription and do not want a discount or plan change. Please stop the automatic renewal now; if I am inside the 30-day refund window on a yearly plan, cancel immediately and refund the payment. Under California Bus. & Prof. Code § 17602 and New York Gen. Bus. Law § 527-a, confirm the cancellation in writing.",
+  "service_id": "s061",
+  "service_name": "Todoist",
+  "service_slug": "todoist",
+  "source_sha256": "732477e9002cb2bcf3e80c0cfe38eed45828ab20568226177fb7a036893dc8b4",
+  "source_url": "https://www.todoist.com/help/account-and-billing/billing/cancel-a-todoist-subscription-08AmJLVkC",
+  "state_law_hooks": [
+    "CA ARL (Cal. Bus. & Prof. Code § 17602)",
+    "NY ARL (N.Y. Gen. Bus. Law § 527-a)",
+    "CCPA/CPRA Right to Access (Cal. Civ. Code § 1798.110)"
+  ],
+  "verified_date": "2026-12-09"
+}

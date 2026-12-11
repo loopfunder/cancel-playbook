@@ -1,0 +1,41 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "ANC*ANCESTRY.COM",
+    "ANC ANCESTRY.COM"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.ancestry.com/account",
+  "category": "News/Media",
+  "click_path": [
+    "Check the charge against your order history. In Account Settings, open Membership and look for Billed through. If it names an app store, cancel in that store. Only the purchaser can cancel a family plan.",
+    "For a direct U.S. trial, act more than two days before it ends. For a direct month-to-month plan, allow more than two business days before renewal. Check the terms of your particular offer.",
+    "For each direct plan you want to stop, choose Cancel membership or Cancel trial. Review any fee and follow the prompts until you see a confirmation number. Save it and the email.",
+    "Check the status and expiration date in Account Settings. Expiring means renewal is off. If you still see a renewal date and have no confirmation, check for another account or contact Ancestry support."
+  ],
+  "dark_patterns": [
+    "A pause can start from the cancellation menu. Billing resumes automatically when the pause ends.",
+    "Some six- and twelve-month commitments bill in monthly installments. Ending early can trigger a fee.",
+    "Canceling Pro Tools alone leaves your family history membership in place."
+  ],
+  "data_export_formats": [
+    "GEDCOM",
+    "ZIP"
+  ],
+  "data_export_notes": "A tree owner can export even with a free account. Under Trees, select your tree, open More and choose Tree Settings. Under Manage your tree, select Export tree, confirm Export and wait for the GEDCOM download button. Unzip the download and check the file in a genealogy app. GEDCOM stores tree facts and may point to media online. Keep separate copies of your own photos and documents.",
+  "data_export_url": "https://help.ancestry.com/hc/en-us/articles/53933352542867-Uploading-and-Downloading-Trees",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Please stop automatic renewal of my Ancestry membership. I decline a pause or a new plan. Tell me about any early cancellation charge before applying it. Please send the confirmation number and end date, and keep my account and family trees intact.",
+  "service_id": "s081",
+  "service_name": "Ancestry",
+  "service_slug": "ancestry",
+  "source_sha256": "af943007b1e964d3a3dc3e41c4122be6e853900dcbef8c208b7f0c1da4407bac",
+  "source_url": "https://help.ancestry.com/hc/en-us/articles/53933302397331-Canceling-a-Membership",
+  "state_law_hooks": [
+    "CA Bus. & Prof. Code § 17602",
+    "NY Gen. Bus. Law § 527-a"
+  ],
+  "verified_date": "2026-12-11"
+}

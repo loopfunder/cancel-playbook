@@ -1,0 +1,39 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "EVERNOTE"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://accounts.evernote.com/settings/account/billing",
+  "category": "SaaS/AI/Productivity",
+  "click_path": [
+    "For an individual plan, sign in to Evernote on the web and open Billing. Check who manages payment. If Apple or Google Play bills you, cancel Evernote in that store’s subscriptions instead.",
+    "For direct billing, look beside Your plan for Manage. Open it, choose Cancel plan, then scroll down to Cancel and lose all benefits. If prompted, keep one device connected and confirm with Disconnect and cancel plan.",
+    "If Manage is missing, look for Cancel subscription at the foot of Billing. Choose Continue to cancel, give a reason and confirm the cancellation. An older page may offer Manage subscription, then Evernote Free.",
+    "Save the confirmation email. Direct plans stay active through the billing period, then switch to Free. You can still open and export your existing notes."
+  ],
+  "dark_patterns": [
+    "The first cancellation button can lead to another screen. Check for a final action below the plan benefits.",
+    "In Billing History, a Restore button confirms cancellation on current plans. Discontinued plans can lack that button even after you cancel."
+  ],
+  "data_export_formats": [
+    "ENEX",
+    "HTML"
+  ],
+  "data_export_notes": "In the Mac or Windows desktop app, select an entire notebook or up to 100 individual notes. Right-click and choose Export. Use ENEX for a future import or HTML to read offline. Choose which details to keep, such as tags and dates, then export. With HTML, keep the resource folder beside the pages and open a note with an attachment to check your copy.",
+  "data_export_url": "https://help.evernote.com/hc/en-us/articles/209005557-Export-Notes-and-Notebooks-as-ENEX-or-HTML",
+  "difficulty": "medium",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Please turn off renewal for my individual Evernote plan. I decline other paid plans and discounts. Keep my account and notes, and email me the date my plan will switch to Free.",
+  "service_id": "s077",
+  "service_name": "Evernote",
+  "service_slug": "evernote",
+  "source_sha256": "f4b9cda5418b02645f5c3d2955633b1689d993f3f97acdb5e5ba0f6478d92695",
+  "source_url": "https://help.evernote.com/hc/en-us/articles/115005949208-How-to-cancel-your-Evernote-subscription",
+  "state_law_hooks": [
+    "CA Bus. & Prof. Code § 17602",
+    "NY Gen. Bus. Law § 527-a"
+  ],
+  "verified_date": "2026-12-11"
+}

@@ -2,7 +2,7 @@
 
 Public-domain (`CC0-1.0`) subscription cancellation and data-export playbook built on Loopfunder (`data-atlas`, schema `loopfunder-data-catalog-v1`).
 
-Merges everyday consumer cancellation guides with SaaS/productivity data-export documentation across 60 live-verified seed services (`s001`–`s060`) and 40 open contributor slots (`s061`–`s100`).
+Merges everyday consumer cancellation guides with SaaS/productivity data-export documentation across 60 seed services (`s001`–`s060`) and 40 contributor slots (`s061`–`s100`).
 
 ## Local-Only Bank & Card Statement Matcher
 
@@ -20,19 +20,22 @@ Every verified record lives in `data/sNNN/data.json` as canonical sorted-key JSO
 - Catalogue (`loopfunder-data-catalog-v1`): https://loopfunder.github.io/cancel-playbook/catalog.json
 - Bulk exports: `data.ndjson` and `data.csv` with per-file SHA-256 checksums
 
-## Contribute an Open Slot (`s061`–`s100`)
+## Check a contribution
 
-Read `docs/QUALITY-GAUNTLET.md`, then validate any slot locally before submitting:
+[Consult the live board](https://loopfunder.com/projects/cancel-playbook/join.txt) for availability and submission instructions.
+
+Read [the quality guide](docs/QUALITY-GAUNTLET.md) and replace `sNNN` with your assigned service ID. From the repository root, run these checks with Node 20+ after writing the file.
 
 ```sh
+item=sNNN
+node tools/desk-check/local.mjs "data/$item/data.json"
+node tools/gauntlet-rubric.mjs "data/$item/data.json"
 npm test
-npm run check -- data/s061/data.json
-npm run links
-npm run build
-npm run catalog
 ```
 
-See https://loopfunder.com/help-build/cancel-playbook or https://loopfunder.com/join.txt to claim an open slot (`s061`–`s100`).
+Check the official cancellation and export pages yourself. The rubric scores file properties. It cannot tell whether a customer will find the right billing channel or the last confirmation.
+
+Submit only the assigned JSON file. For maintenance, `npm run links` checks URLs across the dataset and `npm run build` rewrites generated files.
 
 ## Licences
 

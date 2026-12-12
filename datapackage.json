@@ -2,7 +2,7 @@
   "profile": "data-package",
   "name": "cancel-playbook",
   "title": "Free Unsubscribe & Data-Export Playbook",
-  "description": "Verified cancellation URLs, billing descriptors, click paths, dark-pattern notes, retention refusal scripts, and data-export instructions across 60 everyday consumer and SaaS memberships (CC0-1.0).",
+  "description": "Verified cancellation URLs, billing descriptors, click paths, dark-pattern notes, retention refusal scripts, and data-export instructions across 64 everyday consumer and SaaS memberships (CC0-1.0).",
   "version": "0.1.0",
   "licenses": [
     {
@@ -311,6 +311,26 @@
       "title": "Acorns",
       "path": "https://support.acorns.com/hc/en-us/articles/How-do-I-cancel-my-Acorns-Subscription",
       "hash": "sha256:672b84ddcfe7ec9a900af503266ee39cbd26983b79e0737399c5ada1156d365d"
+    },
+    {
+      "title": "Todoist",
+      "path": "https://www.todoist.com/help/account-and-billing/billing/cancel-a-todoist-subscription-08AmJLVkC",
+      "hash": "sha256:732477e9002cb2bcf3e80c0cfe38eed45828ab20568226177fb7a036893dc8b4"
+    },
+    {
+      "title": "Evernote",
+      "path": "https://help.evernote.com/hc/en-us/articles/115005949208-How-to-cancel-your-Evernote-subscription",
+      "hash": "sha256:f4b9cda5418b02645f5c3d2955633b1689d993f3f97acdb5e5ba0f6478d92695"
+    },
+    {
+      "title": "Ancestry",
+      "path": "https://help.ancestry.com/hc/en-us/articles/53933302397331-Canceling-a-Membership",
+      "hash": "sha256:af943007b1e964d3a3dc3e41c4122be6e853900dcbef8c208b7f0c1da4407bac"
+    },
+    {
+      "title": "Bitwarden",
+      "path": "https://bitwarden.com/help/cancel-a-subscription/",
+      "hash": "sha256:0b172b635a3f2ee0a78aa129955495a59ac498e138cda6c9c3520f250daf0f04"
     }
   ],
   "resources": [
@@ -320,8 +340,8 @@
       "format": "ndjson",
       "mediatype": "application/x-ndjson",
       "encoding": "utf-8",
-      "bytes": 93356,
-      "hash": "sha256:72e8124d9038cdb19bfd4b309ac653958c831256015c9be01d12247da0522670",
+      "bytes": 103145,
+      "hash": "sha256:0c2d796c88472604eef4bae8254788a0a9f353620539050939522c7f0f1445e2",
       "description": "Combined newline-delimited JSON containing one canonical service record per line."
     },
     {
@@ -923,6 +943,46 @@
       "encoding": "utf-8",
       "bytes": 1755,
       "hash": "sha256:a0a54ffc6689f33c4c9e6f5ffc7abd122d0d052db47ae8d19ce716758f1627c8"
+    },
+    {
+      "name": "s061",
+      "title": "Todoist",
+      "path": "data/s061/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 2758,
+      "hash": "sha256:d3ce8d4263c4ded08fcc37d839229632593ea6cf33cb00bd7f9b381b80460297"
+    },
+    {
+      "name": "s077",
+      "title": "Evernote",
+      "path": "data/s077/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 2585,
+      "hash": "sha256:048792ebae8ef8d6574a5e7dd79740e141cd0680b587b61edbb4149e8cd316fc"
+    },
+    {
+      "name": "s081",
+      "title": "Ancestry",
+      "path": "data/s081/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 2702,
+      "hash": "sha256:91a0282a6bb34e285b9ef52d71d801828334b2706763eaa945ac1b0409f8322b"
+    },
+    {
+      "name": "s082",
+      "title": "Bitwarden",
+      "path": "data/s082/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 2386,
+      "hash": "sha256:a1261e50f1af53c8a6ac21f61df2201c0df74c22097a33a6b43e8a7818aaa9c8"
     }
   ]
 }

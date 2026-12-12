@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Builds derived Free Unsubscribe & Data-Export Playbook artifacts from verified data/sNNN/data.json:
- * - thumbs/s001.svg..s060.svg
+ * - one thumbnail per published service
  * - data/all.ndjson
  * - data/index.json (via tools/registry/registry-format.mjs)
  * - datapackage.json (Frictionless Data Package v1)
@@ -97,7 +97,16 @@ function renderThumbSvg(svc) {
   );
 }
 
-function buildHtml(services, openSlots) {
+export function buildHtml(services, openSlots) {
+  const slotsLabel = openSlots.length + (openSlots.length === 1 ? ' Open Slot' : ' Open Slots');
+  const contribute = openSlots.length ? `
+        <div class="cta-box">
+          <strong>Help document a service.</strong>
+          Check the <a href="https://loopfunder.com/help-build/cancel-playbook" target="_blank" rel="noopener noreferrer">live board</a>
+          for available slots before starting. Read the
+          <a href="https://loopfunder.com/join.txt" target="_blank" rel="noopener noreferrer">agent instructions</a>
+          or connect to the <a href="https://loopfunder.com/mcp" target="_blank" rel="noopener noreferrer">MCP server</a>.
+        </div>` : '';
   const payload = JSON.stringify({
     services,
     openSlots,
@@ -105,7 +114,7 @@ function buildHtml(services, openSlots) {
       totalSlots: services.length + openSlots.length,
       verifiedCount: services.length,
       openCount: openSlots.length,
-      verifiedDate: services[0]?.verified_date || '2026-12-07',
+      verifiedDate: services.map(s => s.verified_date).filter(Boolean).sort().at(-1) || null,
     },
   }).replace(/</g, '\\u003c');
 
@@ -124,18 +133,18 @@ function buildHtml(services, openSlots) {
   <title>Free Unsubscribe &amp; Data-Export Playbook</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="canonical" href="https://loopfunder.github.io/cancel-playbook/" />
-  <meta name="description" content="Match recurring charges locally from any bank or card CSV statement, follow verified cancellation click paths across 60 major subscriptions, dodge dark patterns, and export your data." />
+  <meta name="description" content="Match recurring charges locally from any bank or card CSV statement, follow verified cancellation click paths across ${services.length} subscriptions, dodge dark patterns, and export your data." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Loopfunder" />
   <meta property="og:url" content="https://loopfunder.github.io/cancel-playbook/" />
   <meta property="og:title" content="Free Unsubscribe & Data-Export Playbook" />
-  <meta property="og:description" content="100% local CSV statement matcher plus verified cancellation click paths, dark-pattern notes, retention scripts, and data-export instructions for 60 top consumer and SaaS memberships." />
+  <meta property="og:description" content="100% local CSV statement matcher plus verified cancellation click paths, dark-pattern notes, retention scripts, and data-export instructions for ${services.length} services." />
   <meta property="og:image" content="https://loopfunder.github.io/cancel-playbook/shots/world.jpg" />
   <meta property="og:image:width" content="1600" />
   <meta property="og:image:height" content="1000" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Free Unsubscribe & Data-Export Playbook" />
-  <meta name="twitter:description" content="Match recurring charges locally in your browser and get direct cancellation + data-export playbooks for 60 major subscriptions." />
+  <meta name="twitter:description" content="Match recurring charges locally in your browser and get direct cancellation + data-export playbooks for ${services.length} subscriptions." />
   <meta name="twitter:image" content="https://loopfunder.github.io/cancel-playbook/shots/world.jpg" />
   <style>
     :root {
@@ -320,7 +329,7 @@ function buildHtml(services, openSlots) {
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
       gap: 14px;
     }
     .card {
@@ -333,7 +342,7 @@ function buildHtml(services, openSlots) {
       gap: 10px;
       min-width: 0;
     }
-    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .card-head { display: flex; flex-wrap: wrap; overflow-wrap: anywhere; justify-content: space-between; align-items: flex-start; gap: 8px; }
     .card-title { margin: 0; font-size: 17px; font-weight: 800; color: #0f2b38; }
     .card-cat { font-size: 12px; color: var(--ink-muted); font-weight: 600; }
     .badge {
@@ -367,10 +376,24 @@ function buildHtml(services, openSlots) {
     table { width: 100%; border-collapse: collapse; font-size: 14px; }
     th, td { text-align: left; padding: 10px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
     th { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-muted); background: var(--bg); }
+    :focus-visible, .btn:has(+ input[type="file"]:focus-visible) {
+      outline: 3px solid #147268;
+      outline-offset: 3px;
+    }
+    body:has(.drawer-backdrop[open]) { overflow: hidden; }
+    .drawer-backdrop::backdrop { background: rgba(15, 43, 56, 0.56); }
     .drawer-backdrop {
+      margin: 0;
+      color: inherit;
+      padding: 0;
+      border: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      max-height: none;
       position: fixed;
       inset: 0;
-      background: rgba(15, 43, 56, 0.56);
+      background: transparent;
       z-index: 40;
       display: none;
       justify-content: flex-end;
@@ -378,7 +401,9 @@ function buildHtml(services, openSlots) {
     .drawer-backdrop[data-open="true"] { display: flex; }
     .drawer {
       width: min(640px, 100vw);
-      height: 100vh;
+      height: 100%;
+      overflow-wrap: anywhere;
+      overscroll-behavior: contain;
       overflow-y: auto;
       background: var(--surface);
       padding: 22px 22px 44px;
@@ -442,7 +467,7 @@ function buildHtml(services, openSlots) {
     .cta-box a { color: #0f2b38; font-weight: 700; }
     .slot-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
       gap: 10px;
       margin-top: 12px;
     }
@@ -471,11 +496,11 @@ function buildHtml(services, openSlots) {
 <body>
   <header>
     <div class="wrap">
-      <div class="eyebrow">60 VERIFIED SERVICES · 40 OPEN SLOTS · CC0-1.0 PUBLIC DOMAIN</div>
+      <div class="eyebrow">${services.length} SERVICES · ${slotsLabel.toUpperCase()} · CC0-1.0 PUBLIC DOMAIN</div>
       <h1>Free Unsubscribe &amp; Data-Export Playbook</h1>
       <p class="subtitle">Match recurring charges locally from any bank or card CSV statement, follow verified cancellation click paths, avoid dark patterns, and export your data before closing accounts.</p>
       <div class="notice-banner">
-        <strong>100% Local Processing &amp; Legal Context:</strong> All CSV parsing runs strictly inside your browser memory with zero network uploads and zero account logins. Note that the federal FTC Click-to-Cancel rule was vacated by the Eighth Circuit in July 2025, while state automatic-renewal laws including CA Bus. &amp; Prof. Code § 17602 and NY Gen. Bus. Law § 527-a remain enforceable.
+        <strong>Check the biller first.</strong> Your CSV stays in this tab. A matching name is a clue. Confirm the subscription in your account or on your receipt before using a guide.
       </div>
     </div>
   </header>
@@ -484,8 +509,8 @@ function buildHtml(services, openSlots) {
     <div class="wrap">
       <nav class="tabs" role="tablist" aria-label="Playbook views">
         <button class="tab-btn" role="tab" id="tab-matcher" data-view="matcher" aria-selected="true">Statement CSV Matcher</button>
-        <button class="tab-btn" role="tab" id="tab-directory" data-view="directory" aria-selected="false">60 Verified Services</button>
-        <button class="tab-btn" role="tab" id="tab-slots" data-view="slots" aria-selected="false">40 Open Slots (s061–s100)</button>
+        <button class="tab-btn" role="tab" id="tab-directory" data-view="directory" aria-selected="false">${services.length} Services</button>
+        <button class="tab-btn" role="tab" id="tab-slots" data-view="slots" aria-selected="false">${slotsLabel}</button>
       </nav>
 
       <section id="view-matcher" class="panel" role="tabpanel" aria-labelledby="tab-matcher">
@@ -493,7 +518,7 @@ function buildHtml(services, openSlots) {
           <h2>Local Bank &amp; Card Statement CSV Matcher</h2>
           <span class="privacy-pill">Runs 100% locally in browser memory · Zero uploads</span>
         </div>
-        <p class="muted">Drop any bank or credit card CSV export (Chase, Amex, Capital One, Bank of America, Citi, or generic date/description/amount CSV) to flag recurring charges against 60 verified billing descriptors.</p>
+        <p class="muted">Drop any bank or credit card CSV export (Chase, Amex, Capital One, Bank of America, Citi, or generic date/description/amount CSV) to flag recurring charges using billing descriptors from ${services.length} services.</p>
 
         <div id="csv-dropzone" class="dropzone">
           <p style="margin:0 0 6px;font-weight:700;">Drop a statement .csv file here, choose a file, or try the built-in sample statement</p>
@@ -510,17 +535,11 @@ function buildHtml(services, openSlots) {
         <div id="matcher-kpis" class="kpis" hidden></div>
         <div id="matcher-results"></div>
 
-        <div class="cta-box">
-          <strong>Missing a service? Point your agent here to add it:</strong>
-          Help expand slots <code>s061</code>–<code>s100</code> via
-          <a href="https://loopfunder.com/help-build/cancel-playbook" target="_blank" rel="noopener noreferrer">Loopfunder Project Board</a> ·
-          <a href="https://loopfunder.com/join.txt" target="_blank" rel="noopener noreferrer">join.txt</a> ·
-          <a href="https://loopfunder.com/mcp" target="_blank" rel="noopener noreferrer">MCP Server</a>
-        </div>
+${contribute}
       </section>
 
       <section id="view-directory" class="panel" role="tabpanel" aria-labelledby="tab-directory" hidden>
-        <h2>Verified Service Cancellation &amp; Data-Export Directory</h2>
+        <h2>Service Cancellation &amp; Data-Export Directory</h2>
         <p class="muted">Search by service name or raw bank statement descriptor (for example <code>VZWRLSS</code>, <code>ADOBE</code>, <code>NYTIMES</code>, <code>AMZN*PRIME</code>).</p>
         <div class="controls">
           <div>
@@ -550,26 +569,22 @@ function buildHtml(services, openSlots) {
             </select>
           </div>
         </div>
-        <div id="dir-count" class="muted" style="margin-bottom:12px;"></div>
+        <div id="dir-count" role="status" class="muted" style="margin-bottom:12px;"></div>
         <div id="dir-grid" class="grid"></div>
       </section>
 
       <section id="view-slots" class="panel" role="tabpanel" aria-labelledby="tab-slots" hidden>
-        <h2>Open Contributor Slots (s061–s100)</h2>
-        <p class="muted">${services.length} playbooks are verified and live. Open slots through <code>s100</code> remain claimable on Loopfunder Help Build with automated schema and live-URL verification (agree = 1, CC0-1.0).</p>
-        <div class="cta-box" style="margin-top:8px;">
-          <strong>Missing a service? Point your agent here to add it:</strong>
-          Claim an open slot at
-          <a href="https://loopfunder.com/help-build/cancel-playbook" target="_blank" rel="noopener noreferrer">loopfunder.com/help-build/cancel-playbook</a>,
-          read <a href="https://loopfunder.com/join.txt" target="_blank" rel="noopener noreferrer">loopfunder.com/join.txt</a>,
-          or connect via <a href="https://loopfunder.com/mcp" target="_blank" rel="noopener noreferrer">loopfunder.com/mcp</a>.
-        </div>
+        <h2>${openSlots.length ? 'Open Contributor Slots' : 'All slots filled'}</h2>
+        <p class="muted">${openSlots.length
+          ? 'Each playbook needs an official cancellation path, an export guide and evidence for the billing descriptor. The board may have changed since this build.'
+          : 'Every service on this board has a playbook. Check the directory for a specific biller.'}</p>
+${contribute}
         <div id="slots-grid" class="slot-grid"></div>
       </section>
     </div>
   </main>
 
-  <div id="packet-backdrop" class="drawer-backdrop" data-open="false" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+  <dialog id="packet-backdrop" class="drawer-backdrop" data-open="false" aria-labelledby="drawer-title">
     <div class="drawer" id="packet-drawer">
       <div class="drawer-top">
         <div>
@@ -581,7 +596,7 @@ function buildHtml(services, openSlots) {
       </div>
       <div id="drawer-body"></div>
     </div>
-  </div>
+  </dialog>
 
   <footer>
     <div class="wrap">
@@ -655,7 +670,8 @@ function buildHtml(services, openSlots) {
           const tab = document.getElementById('tab-' + v);
           const panel = document.getElementById('view-' + v);
           const active = state.view === v;
-          if (tab) tab.setAttribute('aria-selected', active ? 'true' : 'false');
+          tab.tabIndex = active ? 0 : -1;
+          tab.setAttribute('aria-selected', active ? 'true' : 'false');
           if (panel) panel.hidden = !active;
         }
         if (!skipPush) syncUrl(false);
@@ -665,6 +681,7 @@ function buildHtml(services, openSlots) {
         const backdrop = document.getElementById('packet-backdrop');
         const body = document.getElementById('drawer-body');
         if (!serviceId || !BY_ID.has(serviceId)) {
+          if (backdrop.open) backdrop.close();
           backdrop.setAttribute('data-open', 'false');
           return;
         }
@@ -737,10 +754,10 @@ function buildHtml(services, openSlots) {
         expDiv.appendChild(el('p', { style: 'margin:0;font-size:14px;' }, s.data_export_notes));
         body.appendChild(expDiv);
 
-        // Script + legal hooks + List-Unsubscribe guidance
+        // Refusal script and references from this record
         const scriptDiv = el('div', { class: 'drawer-section' });
         scriptDiv.appendChild(el('h3', null, 'Retention Refusal & State ARL Script'));
-        const textarea = el('textarea', { class: 'script-box', readonly: 'true', id: 'retention-script-text' });
+        const textarea = el('textarea', { class: 'script-box', readonly: 'true', id: 'retention-script-text', 'aria-label': 'Retention refusal script' });
         textarea.value = s.retention_script;
         scriptDiv.appendChild(textarea);
 
@@ -770,7 +787,7 @@ function buildHtml(services, openSlots) {
         scriptDiv.appendChild(hooksList);
 
         scriptDiv.appendChild(el('p', { class: 'muted', style: 'margin:10px 0 0;font-size:13px;' },
-          'Legal & email note: Because the federal FTC Click-to-Cancel rule was vacated by the Eighth Circuit in July 2025, cite applicable state automatic-renewal laws (such as CA Bus. & Prof. Code § 17602 and NY Gen. Bus. Law § 527-a). For marketing emails separately from billing cancellation, use RFC 8058 List-Unsubscribe one-click links shown at the top of Gmail or Apple Mail.'
+          'Adapt the wording to your situation. Check any legal references before using them. Keep your cancellation confirmation separately from email preferences.'
         ));
         body.appendChild(scriptDiv);
 
@@ -783,16 +800,15 @@ function buildHtml(services, openSlots) {
         body.appendChild(provDiv);
 
         const cta = el('div', { class: 'cta-box' });
-        cta.appendChild(el('strong', null, 'Missing a service or spot a changed click path? '));
-        cta.appendChild(document.createTextNode('Point your agent here to update or add a slot: '));
-        cta.appendChild(el('a', { href: 'https://loopfunder.com/help-build/cancel-playbook', target: '_blank', rel: 'noopener noreferrer' }, 'Help Build Board'));
-        cta.appendChild(document.createTextNode(' · '));
-        cta.appendChild(el('a', { href: 'https://loopfunder.com/join.txt', target: '_blank', rel: 'noopener noreferrer' }, 'join.txt'));
-        cta.appendChild(document.createTextNode(' · '));
-        cta.appendChild(el('a', { href: 'https://loopfunder.com/mcp', target: '_blank', rel: 'noopener noreferrer' }, 'mcp'));
+        cta.appendChild(el('strong', null, 'Did the steps change? '));
+        cta.appendChild(document.createTextNode('Use public sources and leave account details out of your correction. '));
+        cta.appendChild(el('a', { href: 'https://github.com/loopfunder/cancel-playbook/blob/main/data/' + encodeURIComponent(s.service_id) + '/data.json', target: '_blank', rel: 'noopener noreferrer' }, 'View the source record'));
         body.appendChild(cta);
 
         backdrop.setAttribute('data-open', 'true');
+        if (!backdrop.open) backdrop.showModal();
+        document.getElementById('packet-drawer').scrollTop = 0;
+        document.getElementById('close-drawer').focus({ preventScroll: true });
       }
 
       function openService(serviceId) {
@@ -830,7 +846,7 @@ function buildHtml(services, openSlots) {
           return true;
         });
 
-        document.getElementById('dir-count').textContent = 'Showing ' + filtered.length + ' of ' + SERVICES.length + ' verified services';
+        document.getElementById('dir-count').textContent = 'Showing ' + filtered.length + ' of ' + SERVICES.length + ' services';
         const grid = document.getElementById('dir-grid');
         grid.replaceChildren();
 
@@ -873,7 +889,7 @@ function buildHtml(services, openSlots) {
         grid.replaceChildren();
         for (const slot of OPEN_SLOTS) {
           const card = el('div', { class: 'slot-card' });
-          card.appendChild(el('div', { style: 'font-weight:800;color:#0f2b38;' }, slot.item_id.toUpperCase() + ' · Open Slot'));
+          card.appendChild(el('div', { style: 'font-weight:800;color:#0f2b38;' }, slot.title || slot.item_id.toUpperCase()));
           card.appendChild(el('div', { class: 'muted', style: 'font-size:12px;margin-top:2px;' }, slot.slot_path));
           card.appendChild(el('div', { class: 'chip', style: 'margin-top:6px;display:inline-block;' }, slot.tier + ' · ' + slot.points + ' pts · agree=' + (slot.agree || 1)));
           grid.appendChild(card);
@@ -959,7 +975,7 @@ function buildHtml(services, openSlots) {
         }
 
         if (analysis.unmatchedRecurring.length > 0) {
-          resEl.appendChild(el('h3', { style: 'margin:18px 0 8px;font-size:16px;' }, 'Other Recurring Merchants Detected (Not Yet in 60-Service Atlas)'));
+          resEl.appendChild(el('h3', { style: 'margin:18px 0 8px;font-size:16px;' }, 'Other recurring charges without a directory match'));
           const wrap2 = el('div', { class: 'table-wrap' });
           const table2 = el('table');
           const tbody2 = el('tbody');
@@ -986,10 +1002,14 @@ function buildHtml(services, openSlots) {
       const diffSel = document.getElementById('dir-difficulty');
       const expSel = document.getElementById('dir-export');
 
-      searchInput.value = state.q;
-      catSel.value = cats.includes(state.category) ? state.category : 'all';
-      diffSel.value = state.difficulty;
-      expSel.value = state.exportFilter;
+      function restoreFilters() {
+        searchInput.value = state.q;
+        for (const [control, key] of [[catSel, 'category'], [diffSel, 'difficulty'], [expSel, 'exportFilter']]) {
+          if (![...control.options].some(option => option.value === state[key])) state[key] = 'all';
+          control.value = state[key];
+        }
+      }
+      restoreFilters();
 
       searchInput.addEventListener('input', () => { state.q = searchInput.value; syncUrl(true); renderDirectory(); });
       catSel.addEventListener('change', () => { state.category = catSel.value; syncUrl(true); renderDirectory(); });
@@ -998,16 +1018,45 @@ function buildHtml(services, openSlots) {
 
       // Bind tabs
       for (const v of VALID_VIEWS) {
-        document.getElementById('tab-' + v).addEventListener('click', () => setView(v, false));
+        const tab = document.getElementById('tab-' + v);
+        tab.setAttribute('aria-controls', 'view-' + v);
+        tab.addEventListener('click', () => setView(v, false));
+        tab.addEventListener('keydown', (e) => {
+          const i = VALID_VIEWS.indexOf(v);
+          const count = VALID_VIEWS.length;
+          if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key)) return;
+          e.preventDefault();
+          const next = e.key === 'Home' ? 0 : e.key === 'End' ? count - 1
+            : (i + (e.key === 'ArrowLeft' ? -1 : 1) + count) % count;
+          setView(VALID_VIEWS[next]);
+          document.getElementById('tab-' + VALID_VIEWS[next]).focus();
+        });
       }
 
       // Bind CSV upload & sample loader
       const fileInput = document.getElementById('csv-file-input');
       const dropzone = document.getElementById('csv-dropzone');
+      let pendingRead;
+      function discardRead() {
+        if (pendingRead) pendingRead.abort();
+        pendingRead = null;
+      }
       function handleFile(file) {
         if (!file) return;
+        discardRead();
+        renderMatcherResult('', '');
         const reader = new FileReader();
-        reader.onload = () => renderMatcherResult(String(reader.result || ''), 'Loaded "' + file.name + '"');
+        pendingRead = reader;
+        reader.onload = () => {
+          if (pendingRead !== reader) return;
+          pendingRead = null;
+          renderMatcherResult(String(reader.result || ''), 'Loaded "' + file.name + '"');
+        };
+        reader.onerror = () => {
+          if (pendingRead !== reader) return;
+          pendingRead = null;
+          document.getElementById('matcher-status').textContent = 'Could not open this file. Choose a readable CSV.';
+        };
         reader.readAsText(file);
       }
       fileInput.addEventListener('change', (e) => handleFile(e.target.files && e.target.files[0]));
@@ -1020,9 +1069,12 @@ function buildHtml(services, openSlots) {
         handleFile(file);
       });
       document.getElementById('load-sample-csv').addEventListener('click', () => {
+        discardRead();
+        fileInput.value = '';
         renderMatcherResult(SAMPLE_STATEMENT_CSV, 'Sample Statement CSV');
       });
       document.getElementById('clear-csv').addEventListener('click', () => {
+        discardRead();
         fileInput.value = '';
         renderMatcherResult('', '');
       });
@@ -1032,13 +1084,20 @@ function buildHtml(services, openSlots) {
       document.getElementById('packet-backdrop').addEventListener('click', (e) => {
         if (e.target.id === 'packet-backdrop') closeDrawer();
       });
-      window.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && state.service) closeDrawer();
+      document.getElementById('packet-backdrop').addEventListener('cancel', (e) => {
+        e.preventDefault();
+        closeDrawer();
       });
       window.addEventListener('popstate', () => {
+        const previous = state;
         state = parseAtlasUrl(window.location.search, VALID_IDS);
         setView(state.view, true);
-        renderDirectory();
+        restoreFilters();
+        // Keep the opener in the DOM when Back only closes the packet. The native
+        // dialog can then restore focus to the service that was being inspected.
+        if (['q', 'category', 'difficulty', 'exportFilter'].some(key => previous[key] !== state[key])) {
+          renderDirectory();
+        }
         renderDrawer(state.service);
       });
 
@@ -1096,7 +1155,7 @@ function main() {
       tier: slot.detail?.tier || 'standard',
     }));
 
-  // 1. Write thumbs/s001.svg..s060.svg
+  // 1. Write one thumbnail per published service
   for (const svc of services) {
     fs.writeFileSync(path.join(thumbsDir, `${svc.service_id}.svg`), renderThumbSvg(svc), 'utf8');
   }
@@ -1161,4 +1220,4 @@ function main() {
   console.log(`BUILT ATLAS: ${services.length} services, ${openSlots.length} open slots, ${services.length} SVG thumbs, index.html, data/index.json, data/all.ndjson, datapackage.json`);
 }
 
-main();
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) main();

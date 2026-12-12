@@ -329,7 +329,7 @@ export function buildHtml(services, openSlots) {
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
       gap: 14px;
     }
     .card {
@@ -342,7 +342,7 @@ export function buildHtml(services, openSlots) {
       gap: 10px;
       min-width: 0;
     }
-    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .card-head { display: flex; flex-wrap: wrap; overflow-wrap: anywhere; justify-content: space-between; align-items: flex-start; gap: 8px; }
     .card-title { margin: 0; font-size: 17px; font-weight: 800; color: #0f2b38; }
     .card-cat { font-size: 12px; color: var(--ink-muted); font-weight: 600; }
     .badge {
@@ -376,10 +376,24 @@ export function buildHtml(services, openSlots) {
     table { width: 100%; border-collapse: collapse; font-size: 14px; }
     th, td { text-align: left; padding: 10px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
     th { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-muted); background: var(--bg); }
+    :focus-visible, .btn:has(+ input[type="file"]:focus-visible) {
+      outline: 3px solid #147268;
+      outline-offset: 3px;
+    }
+    body:has(.drawer-backdrop[open]) { overflow: hidden; }
+    .drawer-backdrop::backdrop { background: rgba(15, 43, 56, 0.56); }
     .drawer-backdrop {
+      margin: 0;
+      color: inherit;
+      padding: 0;
+      border: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      max-height: none;
       position: fixed;
       inset: 0;
-      background: rgba(15, 43, 56, 0.56);
+      background: transparent;
       z-index: 40;
       display: none;
       justify-content: flex-end;
@@ -387,7 +401,9 @@ export function buildHtml(services, openSlots) {
     .drawer-backdrop[data-open="true"] { display: flex; }
     .drawer {
       width: min(640px, 100vw);
-      height: 100vh;
+      height: 100%;
+      overflow-wrap: anywhere;
+      overscroll-behavior: contain;
       overflow-y: auto;
       background: var(--surface);
       padding: 22px 22px 44px;
@@ -451,7 +467,7 @@ export function buildHtml(services, openSlots) {
     .cta-box a { color: #0f2b38; font-weight: 700; }
     .slot-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
       gap: 10px;
       margin-top: 12px;
     }
@@ -553,7 +569,7 @@ ${contribute}
             </select>
           </div>
         </div>
-        <div id="dir-count" class="muted" style="margin-bottom:12px;"></div>
+        <div id="dir-count" role="status" class="muted" style="margin-bottom:12px;"></div>
         <div id="dir-grid" class="grid"></div>
       </section>
 
@@ -568,7 +584,7 @@ ${contribute}
     </div>
   </main>
 
-  <div id="packet-backdrop" class="drawer-backdrop" data-open="false" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+  <dialog id="packet-backdrop" class="drawer-backdrop" data-open="false" aria-labelledby="drawer-title">
     <div class="drawer" id="packet-drawer">
       <div class="drawer-top">
         <div>
@@ -580,7 +596,7 @@ ${contribute}
       </div>
       <div id="drawer-body"></div>
     </div>
-  </div>
+  </dialog>
 
   <footer>
     <div class="wrap">
@@ -654,7 +670,8 @@ ${contribute}
           const tab = document.getElementById('tab-' + v);
           const panel = document.getElementById('view-' + v);
           const active = state.view === v;
-          if (tab) tab.setAttribute('aria-selected', active ? 'true' : 'false');
+          tab.tabIndex = active ? 0 : -1;
+          tab.setAttribute('aria-selected', active ? 'true' : 'false');
           if (panel) panel.hidden = !active;
         }
         if (!skipPush) syncUrl(false);
@@ -664,6 +681,7 @@ ${contribute}
         const backdrop = document.getElementById('packet-backdrop');
         const body = document.getElementById('drawer-body');
         if (!serviceId || !BY_ID.has(serviceId)) {
+          if (backdrop.open) backdrop.close();
           backdrop.setAttribute('data-open', 'false');
           return;
         }
@@ -739,7 +757,7 @@ ${contribute}
         // Refusal script and references from this record
         const scriptDiv = el('div', { class: 'drawer-section' });
         scriptDiv.appendChild(el('h3', null, 'Retention Refusal & State ARL Script'));
-        const textarea = el('textarea', { class: 'script-box', readonly: 'true', id: 'retention-script-text' });
+        const textarea = el('textarea', { class: 'script-box', readonly: 'true', id: 'retention-script-text', 'aria-label': 'Retention refusal script' });
         textarea.value = s.retention_script;
         scriptDiv.appendChild(textarea);
 
@@ -788,6 +806,9 @@ ${contribute}
         body.appendChild(cta);
 
         backdrop.setAttribute('data-open', 'true');
+        if (!backdrop.open) backdrop.showModal();
+        document.getElementById('packet-drawer').scrollTop = 0;
+        document.getElementById('close-drawer').focus({ preventScroll: true });
       }
 
       function openService(serviceId) {
@@ -981,10 +1002,14 @@ ${contribute}
       const diffSel = document.getElementById('dir-difficulty');
       const expSel = document.getElementById('dir-export');
 
-      searchInput.value = state.q;
-      catSel.value = cats.includes(state.category) ? state.category : 'all';
-      diffSel.value = state.difficulty;
-      expSel.value = state.exportFilter;
+      function restoreFilters() {
+        searchInput.value = state.q;
+        for (const [control, key] of [[catSel, 'category'], [diffSel, 'difficulty'], [expSel, 'exportFilter']]) {
+          if (![...control.options].some(option => option.value === state[key])) state[key] = 'all';
+          control.value = state[key];
+        }
+      }
+      restoreFilters();
 
       searchInput.addEventListener('input', () => { state.q = searchInput.value; syncUrl(true); renderDirectory(); });
       catSel.addEventListener('change', () => { state.category = catSel.value; syncUrl(true); renderDirectory(); });
@@ -993,16 +1018,45 @@ ${contribute}
 
       // Bind tabs
       for (const v of VALID_VIEWS) {
-        document.getElementById('tab-' + v).addEventListener('click', () => setView(v, false));
+        const tab = document.getElementById('tab-' + v);
+        tab.setAttribute('aria-controls', 'view-' + v);
+        tab.addEventListener('click', () => setView(v, false));
+        tab.addEventListener('keydown', (e) => {
+          const i = VALID_VIEWS.indexOf(v);
+          const count = VALID_VIEWS.length;
+          if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key)) return;
+          e.preventDefault();
+          const next = e.key === 'Home' ? 0 : e.key === 'End' ? count - 1
+            : (i + (e.key === 'ArrowLeft' ? -1 : 1) + count) % count;
+          setView(VALID_VIEWS[next]);
+          document.getElementById('tab-' + VALID_VIEWS[next]).focus();
+        });
       }
 
       // Bind CSV upload & sample loader
       const fileInput = document.getElementById('csv-file-input');
       const dropzone = document.getElementById('csv-dropzone');
+      let pendingRead;
+      function discardRead() {
+        if (pendingRead) pendingRead.abort();
+        pendingRead = null;
+      }
       function handleFile(file) {
         if (!file) return;
+        discardRead();
+        renderMatcherResult('', '');
         const reader = new FileReader();
-        reader.onload = () => renderMatcherResult(String(reader.result || ''), 'Loaded "' + file.name + '"');
+        pendingRead = reader;
+        reader.onload = () => {
+          if (pendingRead !== reader) return;
+          pendingRead = null;
+          renderMatcherResult(String(reader.result || ''), 'Loaded "' + file.name + '"');
+        };
+        reader.onerror = () => {
+          if (pendingRead !== reader) return;
+          pendingRead = null;
+          document.getElementById('matcher-status').textContent = 'Could not open this file. Choose a readable CSV.';
+        };
         reader.readAsText(file);
       }
       fileInput.addEventListener('change', (e) => handleFile(e.target.files && e.target.files[0]));
@@ -1015,9 +1069,12 @@ ${contribute}
         handleFile(file);
       });
       document.getElementById('load-sample-csv').addEventListener('click', () => {
+        discardRead();
+        fileInput.value = '';
         renderMatcherResult(SAMPLE_STATEMENT_CSV, 'Sample Statement CSV');
       });
       document.getElementById('clear-csv').addEventListener('click', () => {
+        discardRead();
         fileInput.value = '';
         renderMatcherResult('', '');
       });
@@ -1027,12 +1084,14 @@ ${contribute}
       document.getElementById('packet-backdrop').addEventListener('click', (e) => {
         if (e.target.id === 'packet-backdrop') closeDrawer();
       });
-      window.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && state.service) closeDrawer();
+      document.getElementById('packet-backdrop').addEventListener('cancel', (e) => {
+        e.preventDefault();
+        closeDrawer();
       });
       window.addEventListener('popstate', () => {
         state = parseAtlasUrl(window.location.search, VALID_IDS);
         setView(state.view, true);
+        restoreFilters();
         renderDirectory();
         renderDrawer(state.service);
       });

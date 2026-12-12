@@ -1365,10 +1365,15 @@ function buildAtlasUrl(state, baseUrl) {
         closeDrawer();
       });
       window.addEventListener('popstate', () => {
+        const previous = state;
         state = parseAtlasUrl(window.location.search, VALID_IDS);
         setView(state.view, true);
         restoreFilters();
-        renderDirectory();
+        // Keep the opener in the DOM when Back only closes the packet. The native
+        // dialog can then restore focus to the service that was being inspected.
+        if (['q', 'category', 'difficulty', 'exportFilter'].some(key => previous[key] !== state[key])) {
+          renderDirectory();
+        }
         renderDrawer(state.service);
       });
 

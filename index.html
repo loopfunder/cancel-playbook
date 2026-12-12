@@ -365,45 +365,57 @@
       .drawer { padding: 16px 16px 36px; }
     }
   </style>
+  <link rel="stylesheet" href="./src/studio/theme.css">
 </head>
 <body>
+  <nav class="lf-nav" aria-label="Loopfunder">
+  <div class="lf-inner">
+    <a class="lf-brand" href="https://loopfunder.com/"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="44" height="44" viewBox="0 0 44 44" fill="none">
+  <rect width="44" height="44" rx="13" fill="#114a3b"/>
+  <g transform="rotate(-29 22 22)" stroke="#f9f7ef" stroke-width="3.5" stroke-linecap="round">
+    <path d="M22 22c-3-5-5-8-9-8a8 8 0 0 0 0 16c4.5 0 6.3-3.7 9-8s5-8 9-8a8 8 0 0 1 0 16c-2.4 0-4.3-1.1-5.8-3.2"/>
+    <circle cx="31" cy="22" r="2.4" stroke="none" fill="#ffd56b"/>
+  </g>
+</svg>Loopfunder</a>
+    <a class="lf-browse" href="https://loopfunder.com/help-build">All projects</a>
+    <a class="lf-board" href="https://loopfunder.com/help-build/cancel-playbook">Project board <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+</nav>
   <header>
-    <div class="wrap">
-      <div class="eyebrow">64 SERVICES · 36 OPEN SLOTS · CC0-1.0 PUBLIC DOMAIN</div>
-      <h1>Free Unsubscribe &amp; Data-Export Playbook</h1>
-      <p class="subtitle">Match recurring charges locally from any bank or card CSV statement, follow verified cancellation click paths, avoid dark patterns, and export your data before closing accounts.</p>
-      <div class="notice-banner">
-        <strong>Check the biller first.</strong> Your CSV stays in this tab. A matching name is a clue. Confirm the subscription in your account or on your receipt before using a guide.
-      </div>
-    </div>
+    <div class="atlas-splash"><div class="wrap"><div class="atlas-intro"><div class="eyebrow">64 SERVICES · 36 OPEN SLOTS · CC0-1.0 PUBLIC DOMAIN</div>
+      <h1>Subscription playbook</h1>
+      <p class="subtitle">Match recurring charges on your statement, find cancellation steps and save a copy of your data before closing an account.</p></div></div></div>
   </header>
 
   <main>
     <div class="wrap">
       <nav class="tabs" role="tablist" aria-label="Playbook views">
-        <button class="tab-btn" role="tab" id="tab-matcher" data-view="matcher" aria-selected="true">Statement CSV Matcher</button>
+        <button class="tab-btn" role="tab" id="tab-matcher" data-view="matcher" aria-selected="true">Check a statement</button>
         <button class="tab-btn" role="tab" id="tab-directory" data-view="directory" aria-selected="false">64 Services</button>
         <button class="tab-btn" role="tab" id="tab-slots" data-view="slots" aria-selected="false">36 Open Slots</button>
       </nav>
 
       <section id="view-matcher" class="panel" role="tabpanel" aria-labelledby="tab-matcher">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-          <h2>Local Bank &amp; Card Statement CSV Matcher</h2>
-          <span class="privacy-pill">Runs 100% locally in browser memory · Zero uploads</span>
+          <h2>Find recurring charges</h2>
+          <span class="privacy-pill">Your CSV stays on this device</span>
         </div>
-        <p class="muted">Drop any bank or credit card CSV export (Chase, Amex, Capital One, Bank of America, Citi, or generic date/description/amount CSV) to flag recurring charges using billing descriptors from 64 services.</p>
+        <p class="muted">We compare the names on your bank or card statement with billing descriptors from 64 services.</p>
 
         <div id="csv-dropzone" class="dropzone">
-          <p style="margin:0 0 6px;font-weight:700;">Drop a statement .csv file here, choose a file, or try the built-in sample statement</p>
-          <p class="muted" style="margin:0;">Supports negative-charge and positive-debit CSV exports. Nothing leaves this tab.</p>
+          <p style="margin:0 0 6px;font-weight:700;">Drop a CSV statement here</p>
+          <p class="muted" style="margin:0;">Include a date, description and amount. You can also try a sample first.</p>
           <div class="btn-row">
-            <label class="btn btn-primary" for="csv-file-input" style="margin:0;text-transform:none;letter-spacing:0;color:#fff;">Choose Statement CSV</label>
+            <label class="btn btn-primary" for="csv-file-input" style="margin:0;text-transform:none;letter-spacing:0;color:#fff;">Choose a CSV</label>
             <input id="csv-file-input" type="file" accept=".csv,text/csv" style="position:absolute;left:-9999px;width:1px;height:1px;" />
-            <button type="button" id="load-sample-csv" class="btn">Load Sample Statement CSV</button>
+            <button type="button" id="load-sample-csv" class="btn">Try a sample</button>
             <button type="button" id="clear-csv" class="btn">Clear</button>
           </div>
         </div>
 
+        <div class="notice-banner">
+        <strong>Check the biller first.</strong> Your CSV stays in this tab. A matching name is a clue. Confirm the subscription in your account or on your receipt before using a guide.
+      </div>
         <div id="matcher-status" class="muted" aria-live="polite"></div>
         <div id="matcher-kpis" class="kpis" hidden></div>
         <div id="matcher-results"></div>
@@ -419,7 +431,7 @@
       </section>
 
       <section id="view-directory" class="panel" role="tabpanel" aria-labelledby="tab-directory" hidden>
-        <h2>Service Cancellation &amp; Data-Export Directory</h2>
+        <h2>Find a service</h2>
         <p class="muted">Search by service name or raw bank statement descriptor (for example <code>VZWRLSS</code>, <code>ADOBE</code>, <code>NYTIMES</code>, <code>AMZN*PRIME</code>).</p>
         <div class="controls">
           <div>
@@ -454,7 +466,7 @@
       </section>
 
       <section id="view-slots" class="panel" role="tabpanel" aria-labelledby="tab-slots" hidden>
-        <h2>Open Contributor Slots</h2>
+        <h2>Services to document</h2>
         <p class="muted">Each playbook needs an official cancellation path, an export guide and evidence for the billing descriptor. The board may have changed since this build.</p>
 
         <div class="cta-box">

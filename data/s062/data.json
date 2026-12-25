@@ -1,0 +1,45 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "NORDVPN",
+    "LAGOSEC",
+    "NORDSEC"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://support.nordvpn.com/hc/en-us/articles/19556844985489-How-to-cancel-auto-renewal-for-your-NordVPN-subscription#h_01JQ66V9BSRHQHMGGC4PX16EC7",
+  "category": "SaaS/AI/Productivity",
+  "click_path": [
+    "Work out who bills you. These steps cover a personal plan bought on the NordVPN website and managed in Nord Account. If your receipt is from Google Play, the Apple App Store or the Amazon Appstore, cancel in that store's subscription settings. If a shop or reseller sold you the plan, its own terms decide how to cancel.",
+    "Check your statement against Billing and Billing history in Nord Account. NordVPN's terms name Lagosec, Inc. as the main payment company for United States customers and NordSec B.V. for PayPal payments in the European Union. NordVPN does not publish the exact statement wording, and either company name could also relate to NordPass or NordLocker.",
+    "Note the renewal date, then act early. Monthly plans are charged on the renewal day. All other plans are charged 14 days before the new period starts, so cancel before that charge date. If you are on a free trial, cancel before the trial ends.",
+    "Sign in at my.nordaccount.com, open Billing and stay on the Subscriptions tab. Click Cancel next to Auto-renewal.",
+    "Read the page that lists when each service stops. Click Cancel auto-renewal to confirm. Keep auto-renewal, beside it, leaves the plan running.",
+    "Check that Auto-renewal now shows OFF and that an Expires on date appears. Look for the confirmation email and save it. Paid access continues until the current period ends. If you have more than one subscription, such as a separate dedicated IP, check each one.",
+    "Turning off renewal does not request a refund and does not delete your account. Those are separate requests."
+  ],
+  "dark_patterns": [
+    "Plans other than monthly are charged 14 days before the current period ends, so waiting until the last day is too late to avoid the renewal charge.",
+    "An introductory price covers only the first period. Renewal is charged at the price in force on the renewal date, which can be higher.",
+    "After you cancel, the subscription page still shows a prominent Enable auto-renewal button. Do not click it if you want the plan to end."
+  ],
+  "data_export_formats": [
+    "Receipt or invoice (from Billing history)",
+    "Privacy Request Copy (format not stated)"
+  ],
+  "data_export_notes": "No self-service download of all account data was found in the NordVPN help pages checked. For payment records, open Billing, then Billing history, choose Get invoice and save the receipt or invoice you need. For a copy of your personal data, email privacy@nordaccount.com, which the privacy policy gives for access and portability requests. Expect to verify that you own the account. The policy does not state a file format, and rights depend on where you live. NordVPN says it does not log browsing activity, so do not expect a browsing history. If you also plan to delete your Nord Account, first export passwords from NordPass and files from NordLocker, because deletion is permanent and covers all three products. The policy says billing and payment records are kept for ten years after the last transaction.",
+  "data_export_url": "https://my.nordaccount.com/legal/privacy-policy/",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Please turn off auto-renewal on my NordVPN subscription. I do not want a discount, a longer plan or an upgrade. Leave my account open and my current access running until the paid period ends. Please confirm in writing that auto-renewal is off, the date my access ends and that no further renewal charge is scheduled.",
+  "service_id": "s062",
+  "service_name": "NordVPN",
+  "service_slug": "nordvpn",
+  "source_sha256": "08e67a7b487bbe6619cc07fb3176e72696a329408bc96adff3b48bc31e50c1df",
+  "source_url": "https://support.nordvpn.com/hc/en-us/articles/19556844985489-How-to-cancel-auto-renewal-for-your-NordVPN-subscription",
+  "state_law_hooks": [
+    "CA Bus. & Prof. Code § 17602",
+    "NY Gen. Bus. Law § 527-a"
+  ],
+  "verified_date": "2026-12-24"
+}

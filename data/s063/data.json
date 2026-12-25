@@ -1,0 +1,46 @@
+{
+  "attested_original": true,
+  "billing_descriptors": [
+    "CRUNCHYROLL",
+    "CRI*CRUNCHYROLL",
+    "PAYPAL *CRUNCHYROLL"
+  ],
+  "cancel_method": "self_serve_web",
+  "cancel_url": "https://www.crunchyroll.com/account/membership",
+  "category": "Streaming/Video",
+  "click_path": [
+    "Find out who bills you first. Sign in at crunchyroll.com in a web browser, pick your profile if asked, then open the profile icon, Settings, Membership Info. The steps below are for a Premium membership bought on the website with a card or PayPal.",
+    "If another company bills you, cancel there instead. For Apple or Google billing, open the Crunchyroll app, tap your profile, Membership, then Manage. For PlayStation, Roku, Amazon or YouTube, use the subscription settings of that service. Amazon Prime Video and The Roku Channel subscribers may have no Crunchyroll login at all.",
+    "For direct billing, choose Cancel Subscription on the Membership Info page before the renewal date shown by your last receipt.",
+    "Click No thanks, Finish Cancellation.",
+    "On the feedback screen, click Submit and exit, or Skip and exit if you do not want to give a reason.",
+    "Return to Membership Info and check that it now shows an end date. A paid membership keeps its Premium perks until that date and does not renew.",
+    "If you are on a direct free trial, note that access ends as soon as you cancel. The standard trial is 7 days, but promotions differ, so check the trial end date on Membership Info or in the sign-up email."
+  ],
+  "dark_patterns": [
+    "The Cancel Subscription button does not finish the job. You must also click No thanks, Finish Cancellation, and then leave a feedback screen.",
+    "The mobile app shows no cancel option to people who subscribed on the website or through a partner such as PlayStation.",
+    "A pending payment can hide the cancel option or show \"You may not cancel your membership at this time\". Crunchyroll says to wait 24 hours, then ask its support team to clear the transaction.",
+    "Deleting the app, signing out or removing the payment method does not stop the charges."
+  ],
+  "data_export_formats": [
+    "Privacy Request Copy (file type not stated)"
+  ],
+  "data_export_notes": "The help pages checked describe no self-serve download of watch history, Watchlist or Crunchylists. The Data Privacy page links separate request forms for the UK and EU, for covered US states and for Brazil. The US privacy policy sends California residents to the same US form. Ask for access to your personal information, not deletion, and expect an identity check. People elsewhere are told to contact Crunchyroll Support. The file type and exact contents of the copy are not stated. Cancelling alone keeps the account, watch history and watchlists, so you can still request a copy afterwards. Account deletion is a separate, permanent request made in the mobile app after cancelling, so get your copy first. Crunchylists are a Premium feature, so write down any you want to keep before the membership ends.",
+  "data_export_url": "https://help.crunchyroll.com/article/data-privacy",
+  "difficulty": "easy",
+  "http_status": 200,
+  "licence": "CC0-1.0",
+  "retention_script": "Please turn off automatic renewal on my Crunchyroll Premium membership. I do not want another plan, a discount or a pause. If a pending payment is blocking the cancel button, please clear it and finish the cancellation. Keep my account and watch history, and send me written confirmation of the date my access ends.",
+  "service_id": "s063",
+  "service_name": "Crunchyroll",
+  "service_slug": "crunchyroll",
+  "source_sha256": "ae7f2d344f076fec8fb65c7d5925c19e54ba7ae0bdd1dbf31c9ab4909bb720c6",
+  "source_url": "https://help.crunchyroll.com/article/how-do-i-cancel-my-membership",
+  "state_law_hooks": [
+    "California Automatic Renewal Law (Cal. Bus. & Prof. Code § 17602), for California consumers",
+    "New York automatic renewal law (N.Y. Gen. Bus. Law § 527-a), for New York consumers",
+    "CCPA right to know (Cal. Civ. Code § 1798.110), for a California resident asking for a copy of their data"
+  ],
+  "verified_date": "2026-12-25"
+}
